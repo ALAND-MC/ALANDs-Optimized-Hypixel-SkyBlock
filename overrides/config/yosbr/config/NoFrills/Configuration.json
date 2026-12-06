@@ -362,7 +362,8 @@
     "back": "key.keyboard.x"
   },
   "forceNametag": {
-    "enabled": false
+    "enabled": true,
+    "self": true
   },
   "hotbarScrollLock": {
     "enabled": false

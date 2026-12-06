@@ -30,7 +30,7 @@
               "status": "CORRECT"
             },
             "COMPOST": {
-              "amount": 398,
+              "amount": 492,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -90,7 +90,7 @@
               "status": "CORRECT"
             },
             "SEEDS": {
-              "amount": 0,
+              "amount": 500,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -110,7 +110,7 @@
               "status": "CORRECT"
             },
             "WHEAT": {
-              "amount": 0,
+              "amount": 280,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -330,7 +330,7 @@
               "status": "CORRECT"
             },
             "CARNIVAL_TICKET": {
-              "amount": 3576,
+              "amount": 3651,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -340,7 +340,7 @@
               "status": "CORRECT"
             },
             "ECTOPLASM": {
-              "amount": 3,
+              "amount": 4,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -370,12 +370,12 @@
               "status": "CORRECT"
             },
             "GREEN_CANDY": {
-              "amount": 3520,
+              "amount": 3539,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "GREEN_GIFT": {
-              "amount": 1739,
+              "amount": 1747,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -425,7 +425,7 @@
               "status": "CORRECT"
             },
             "REFINED_MINERAL": {
-              "amount": 600,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -470,7 +470,7 @@
               "status": "CORRECT"
             },
             "RED_GIFT": {
-              "amount": 7950,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2360,7 +2360,7 @@
               "status": "CORRECT"
             },
             "JUNGLE_KEY": {
-              "amount": 0,
+              "amount": 1,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2715,7 +2715,7 @@
               "status": "CORRECT"
             },
             "FISH_BAIT": {
-              "amount": 0,
+              "amount": 16,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2780,7 +2780,7 @@
               "status": "CORRECT"
             },
             "WHALE_BAIT": {
-              "amount": 143,
+              "amount": 142,
               "lastChange": 0,
               "status": "CORRECT"
             },

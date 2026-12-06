@@ -1,4 +1,4 @@
-version:4903
+version:5023
 ao:true
 biomeBlendRadius:2
 chunkSectionFadeInTime:0.75
@@ -18,8 +18,10 @@ graphicsPreset:"custom"
 prioritizeChunkUpdates:0
 fullscreen:false
 exclusiveFullscreen:true
+macFullscreenMenuVisibility:false
 gamma:0.5
 guiScale:3
+debugGuiScale:0
 maxAnisotropyBit:2
 textureFiltering:0
 maxFps:260
@@ -64,7 +66,7 @@ damageTiltStrength:0.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:false
-resourcePacks:["vanilla","server/00000000/242681e6-5e10-3cc8-8a64-451bdbf97e0b","file/Stay True 1.21.5.zip","file/FurSky Reborn.cats.zip","file/Skyblock Dark UI 1.19 for 26.1.2+.zip","file/Dark Skyblock v2.0c.cats.zip","file/§6§lCC Click Sound §e§l26.1+.zip","file/§6§lALAND\u0027s Enchanted Books - Hypixel SkyBlock §e§l26.1.2+.zip","file/§6§lVanilla Tweaks 26.1.x.zip"]
+resourcePacks:["vanilla","server/00000000/242681e6-5e10-3cc8-8a64-451bdbf97e0b","file/Stay True 1.21.5.zip","file/FurSky Reborn.cats.zip","file/Skyblock Dark UI 1.19 for 26.1.2+.zip","file/Dark Skyblock v2.0c.cats.zip","file/§6§lCC Click Sound §e§l26.1+.zip","file/§6§lALAND\u0027s Enchanted Books - Hypixel SkyBlock §e§l26.1.2+.zip","file/§6§lVanilla Tweaks 26.3.x.zip"]
 incompatibleResourcePacks:["file/Stay True 1.21.5.zip","file/§6§lALAND\u0027s Enchanted Books - Hypixel SkyBlock §e§l26.1.2+.zip"]
 lastServer:
 lang:en_us
@@ -89,8 +91,9 @@ mainHand:"right"
 attackIndicator:0
 tutorialStep:none
 mouseWheelSensitivity:1.0
-rawMouseInput:true
 allowCursorChanges:true
+quitShortcuts:true
+ctrlClickEmulatesRightClick:false
 glDebugVerbosity:1
 skipMultiplayerWarning:true
 hideMatchedNames:true
@@ -170,6 +173,7 @@ key_key.debug.profilingChart:key.keyboard.1
 key_key.debug.fpsCharts:key.keyboard.2
 key_key.debug.networkCharts:key.keyboard.3
 key_key.debug.lightmapTexture:key.keyboard.4
+key_key.debug.improvedTransparency:key.keyboard.x
 key_key.stfu.narrator_hotkey:key.keyboard.unknown
 key_key.stfu.skip_music:key.keyboard.unknown
 key_key.stfu.toggle_music:key.keyboard.unknown
@@ -200,17 +204,17 @@ key_key.skyblocker.loadout.09:key.keyboard.9
 key_key.skyblocker.loadout.10:key.keyboard.0
 key_key.skyblocker.loadout.11:key.keyboard.minus
 key_key.skyblocker.loadout.12:key.keyboard.equal
-key_key.skyblocker.valueBreadownPopup:key.keyboard.unknown
 key_key.skyblocker.hotbarSlotLock:key.keyboard.unknown
+key_key.skyblocker.valueBreadownPopup:key.keyboard.unknown
 key_key.skyblocker.itemProtection:key.keyboard.unknown
 key_key.skyblocker.itemPriceLookup:key.keyboard.g
 key_key.skyblocker.slottext:key.keyboard.unknown
 key_key.skyblocker.wikiLookup.independent:key.keyboard.unknown
 key_key.skyblocker.toggleA:key.keyboard.unknown
 key_key.skyblocker.defaultTgl:key.keyboard.unknown
-key_skyocean.keybind.customize:key.keyboard.unknown
-key_skyocean.keybind.item_highlight:key.keyboard.unknown
 key_skyocean.keybind.item_search:key.keyboard.o
+key_skyocean.keybind.item_highlight:key.keyboard.unknown
+key_skyocean.keybind.customize:key.keyboard.unknown
 key_skyocean.keybind.item_value:key.keyboard.j
 key_skyocean.keybind.crafthelper:key.keyboard.v
 key_zoomify.key.zoom:key.keyboard.c

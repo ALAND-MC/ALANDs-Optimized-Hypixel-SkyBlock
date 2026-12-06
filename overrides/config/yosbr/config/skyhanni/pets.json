@@ -6,7 +6,7 @@
           "pets": [
             {
               "petInternalName": "RABBIT;5",
-              "exp": 4.83310958E7,
+              "exp": 4.84723215E7,
               "uuid": "50dc765b-bdaa-4993-934f-3bf11d407909"
             },
             {
@@ -87,7 +87,7 @@
             {
               "petInternalName": "GOLDEN_DRAGON;4",
               "heldItemInternalName": "MINOS_RELIC",
-              "exp": 2.246263498E8,
+              "exp": 2.246437414E8,
               "uuid": "247b2800-ad4f-4e15-bc56-00f70744e29e"
             },
             {
@@ -459,7 +459,7 @@
             {
               "petInternalName": "ROSE_DRAGON;4",
               "heldItemInternalName": "POIGNANT_LUCKY_CLOVER",
-              "exp": 3.902623817E8,
+              "exp": 3.970521662E8,
               "uuid": "c2911091-0dac-41fa-8876-b676c669b039"
             },
             {
@@ -483,7 +483,7 @@
             {
               "petInternalName": "GOLDEN_DRAGON;4",
               "heldItemInternalName": "PET_ITEM_COMBAT_SKILL_BOOST_EPIC",
-              "exp": 1.0515862145578669E8,
+              "exp": 1.0643333017054217E8,
               "uuid": "f725eeaa-c149-4f88-9ead-0106b31c0679"
             },
             {

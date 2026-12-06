@@ -178,8 +178,6 @@
     "show_f_p_s_extended": true,
     "show_coords": false,
     "reduce_resolution_on_mac": false,
-    "wayland_fullscreen_resolution": false,
-    "wayland_fullscreen_resolution_recovery_pending": false,
     "use_adaptive_sync": false,
     "cloud_height_override": false,
     "cloud_height": 192,
