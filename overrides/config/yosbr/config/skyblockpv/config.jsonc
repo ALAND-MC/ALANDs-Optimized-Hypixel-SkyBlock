@@ -8,6 +8,7 @@
     "currency": "USD",
     "alignCategoryButtonsLeft": true,
     "showPronouns": true,
+    "showPronounsDecoration": true,
     // Valid Values: OFF, OPEN_PV, BREAKDOWN
     "partyFinderMessage": "OPEN_PV",
     "disableOutsideHypixel": false,

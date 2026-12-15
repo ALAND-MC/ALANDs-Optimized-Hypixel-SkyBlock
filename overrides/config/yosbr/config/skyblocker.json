@@ -34,7 +34,7 @@
       "enableObtainedDate": false,
       "enableMuseumInfo": false,
       "enableExoticTooltip": true,
-      "enableAccessoriesHelper": true,
+      "enableAccessoriesHelper": false,
       "dungeonQuality": true,
       "showEssenceCost": false,
       "enableEstimatedItemValue": false,
@@ -221,14 +221,14 @@
         "Small Brain IV"
       ],
       "auctionHistory": [
+        "Manti-core",
         "new year cake",
-        "Slug",
-        "Finn\u0027s Focaccia"
+        "Slug"
       ],
       "museumHistory": [
-        "Diamond Necron Head",
-        "ghost",
-        "Gemstone Gauntlet"
+        "Pooch Sword",
+        "mast",
+        "mask"
       ]
     },
     "bazaarQuickQuantities": {
@@ -277,7 +277,7 @@
     "enableDateCalculator": true,
     "enableCopyUnderbidPrice": true,
     "enableAnvilHelper": true,
-    "enableAccessoriesHelperWidget": true,
+    "enableAccessoriesHelperWidget": false,
     "buildersWand": {
       "enableBuildersWandPreview": true,
       "previewOpacity": 0.5
@@ -355,6 +355,7 @@
     "hideSoulweaverSkulls": false,
     "dungeonMap": {
       "enableMap": true,
+      "showScoreMap": false,
       "fancyMap": true,
       "showSelfHead": true,
       "showRoomLabels": true,
@@ -428,7 +429,7 @@
       "showGate": true
     },
     "secretWaypoints": {
-      "enableSecretWaypoints": true,
+      "enableSecretWaypoints": false,
       "waypointType": "OUTLINE",
       "adaptiveBoxSize": false,
       "showSecretText": true,
@@ -492,7 +493,7 @@
       "enableProfitCalculator": true,
       "includeKismet": false,
       "includeEssence": true,
-      "croesusProfit": true,
+      "croesusProfit": false,
       "neutralThreshold": 1000,
       "neutralColor": "DARK_GRAY",
       "profitColor": "DARK_GREEN",
@@ -621,7 +622,7 @@
       "y": 0
     },
     "visitorHelper": {
-      "enabled": false,
+      "enabled": true,
       "showInGardenOnly": false,
       "showInStacks": false
     },
@@ -711,8 +712,8 @@
     }
   },
   "slayers": {
-    "highlightMinis": "GLOW",
-    "highlightBosses": "GLOW",
+    "highlightMinis": "OFF",
+    "highlightBosses": "OFF",
     "highlightColor": -47104,
     "displayBossbar": false,
     "bossSpawnAlert": false,

@@ -95,6 +95,10 @@
       "volume": 0.25
     },
     {
+      "soundId": "minecraft:entity.creaking.ambient",
+      "volume": 0.1
+    },
+    {
       "soundId": "minecraft:entity.creaking.death",
       "volume": 0.25
     },

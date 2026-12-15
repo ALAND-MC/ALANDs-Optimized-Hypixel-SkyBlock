@@ -1,0 +1,362 @@
+{
+  "rconfig:version": 0,
+  "partyCommands": {
+    "partyCommandsEnabled": true,
+    "partyCommandWarp": false,
+    "partyCommandTransfer": false,
+    "partyCommandPing": false,
+    "partyCommandAllInvite": false,
+    "partyCommandTps": false,
+    "partyCommandPromote": false,
+    "partyCommandKick": false,
+    "partyCommandKuudra": true,
+    "partyCommandChests": true,
+    "partyCommandRuns": true,
+    "partyCommandProfit": true,
+    "partyCommandPersonalBest": true
+  },
+  "partyJoinSound": true,
+  "waypointConfig": {
+    "renderWaypoints": false,
+    "waypointsDuration": 7,
+    "waypointOpacity": 0.8,
+    "waypointStyle": "OUTLINE"
+  },
+  "loadoutsKeybinds": false,
+  "preventClosingLoadoutMenu": true,
+  "loadoutsSound": true,
+  "wardrobeKeybinds": false,
+  "wardrobeSound": true,
+  "arrowTracker": false,
+  "arrowTrackerNotifications": true,
+  "arrowTrackerVisibility": "ALWAYS",
+  "limboAlert": false,
+  "fixFishingHook": true,
+  "muteFishingCastSound": false,
+  "muteTerminatorCooldownSound": true,
+  "iqChat": false,
+  "iqChatShowDiscord": true,
+  "iqChatMentionSound": true,
+  "discordRichPresence": false,
+  "rpcRunLine1": "Tier",
+  "rpcRunLine2": "Phase",
+  "rpcLobbyLine1": "SessionRuns",
+  "rpcLobbyLine2": "Party",
+  "rpcImageText": "Off",
+  "rpcShowTimer": true,
+  "rpcProfileButton": false,
+  "Kuudra Utilities": {
+    "kuudraWrLeaderboard": true,
+    "kuudraWrLeaderboardConfig": {
+      "wrTrackRuns": true,
+      "wrRecordAlert": true,
+      "wrSoundAlert": true,
+      "wrPossibleWrMessage": true,
+      "wrBestRunPerParty": true,
+      "wrShowRecordIcons": true,
+      "wrAlertDaily": true,
+      "wrAlertWeekly": true,
+      "wrAlertMonthly": true,
+      "wrAlertLifetime": true,
+      "lbCompletions": true,
+      "lbPowerRanking": true,
+      "lbPlayerStats": true,
+      "lbProfileOnPartyJoin": true,
+      "wrResetAlert": true,
+      "wrResultsAlert": true
+    },
+    "personalBestTracker": true,
+    "phaseSplitsPBTracker": true,
+    "customSplits": true,
+    "splitColorConfig": {
+      "title": "AQUA",
+      "supplies": "DARK_AQUA",
+      "build": "DARK_AQUA",
+      "eaten": "DARK_AQUA",
+      "stun": "DARK_AQUA",
+      "dps": "DARK_AQUA",
+      "skip": "DARK_AQUA",
+      "boss": "DARK_AQUA",
+      "overall": "DARK_AQUA",
+      "pace": "DARK_AQUA"
+    },
+    "customSplitsBenchmarks": {
+      "supplies": 22.5,
+      "build": 12.5,
+      "eaten": 4.4,
+      "stun": 0.0,
+      "dps": 3.5,
+      "skip": 4.6,
+      "boss": 2.0
+    },
+    "kuudraProfitTracker": true,
+    "profitTrackerColorConfig": {
+      "titleColor": "AQUA",
+      "profitLabelColor": "WHITE",
+      "runsLabelColor": "WHITE",
+      "chestsLabelColor": "WHITE",
+      "rerollsLabelColor": "WHITE",
+      "avgTimeLabelColor": "WHITE",
+      "timeLabelColor": "WHITE",
+      "rateLabelColor": "WHITE",
+      "trackingLabelColor": "WHITE"
+    },
+    "profitTrackerConfig": {
+      "sessionResetMinutes": 20,
+      "profitTrackerVisibility": "KUUDRA_AREAS",
+      "bazaarPricingMode": "SELL_ORDER",
+      "crimsonIsleFaction": "MAGE",
+      "armorValueType": "SALVAGE",
+      "kuudraPetBonus": 20,
+      "attributeBonus": 0.0,
+      "hideWidgetDuringRunPhase": false
+    },
+    "chestCounterTracker": true,
+    "chestCounterConfig": {
+      "chestCounterVisibility": "KUUDRA_AREAS",
+      "chestCounterPartyAnnouncements": true,
+      "chestCounterSmartTracking": true
+    },
+    "chestValueWidget": true,
+    "croesusHelper": true,
+    "autoRequeue": true,
+    "autoRequeueConfig": {
+      "requeueDelay": 20,
+      "autoStopAutoRequeue": false,
+      "autoStopAutoRequeueOverallSeconds": 50.49
+    },
+    "kuudraNotifications": {
+      "kuudraNotificationsSound": true,
+      "kuudraNotificationBuildStarted": false,
+      "kuudraNotificationIchorUsed": false,
+      "kuudraNotificationNoPre": true,
+      "kuudraNotificationSosReminder": true,
+      "kuudraPhaseAlert": false,
+      "kuudraNotificationBuildDone": false,
+      "kuudraNotificationSuppliesDone": true,
+      "kuudraNotificationCannonball": true,
+      "supplyPickingAlert": true,
+      "supplyDroppedTitle": true,
+      "placedSupplyTitle": true,
+      "supplyPickedUpTitle": true
+    },
+    "abilityAnnounce": {
+      "abilityAnnounceSpiritSpark": true,
+      "abilityAnnounceHollowedRush": true,
+      "abilityAnnounceRagingWind": true,
+      "abilityAnnounceIchorPool": true,
+      "abilityAnnounceManaDrain": true
+    },
+    "hideUselessArmorStands": true,
+    "hideUselessArmorStandsConfig": {
+      "build": true,
+      "rightCannon": false,
+      "leftCannon": false,
+      "shop": true,
+      "others": false
+    },
+    "hideMobNametags": true,
+    "hideKuudraBossBar": false,
+    "etherwarpHelper": true
+  },
+  "Phase 1 - Supplies": {
+    "supplyTimers": true,
+    "supplyTimesConfig": {
+      "supplyTimesTitleColor": "AQUA",
+      "supplyTimerCountdown": true,
+      "supplyTimerCountdownWidget": false,
+      "supplyTimesPlacementDelay": false
+    },
+    "supplyProgressDisplay": true,
+    "pearlWaypoints": true,
+    "pearlWaypointsConfig": {
+      "pearlWaypointColor": -16711681,
+      "pearlWaypointSize": -2,
+      "pearlWaypointsScale": 0.05,
+      "pearlWaypointPingMs": 100,
+      "pearlWaypointTalismanTier": "TIER_3",
+      "pearlWaypointTimes": "TIMER_SECONDS",
+      "pearlWaypointTextPosition": "BELOW",
+      "pearlWaypointRenderStyle": "SQUARE",
+      "pearlWaypointBlockOutlines": true,
+      "pearlThrowAlert": true,
+      "pearlWaypointAreaDebug": false,
+      "pearlWaypointOffsets": false,
+      "pearlFlatXAreaYOffset": 0,
+      "pearlFlatEqualsAreaYOffset": 0,
+      "pearlFlatSlashAreaYOffset": 0,
+      "pearlFlatTriangleAreaYOffset": 0,
+      "pearlFlatSquareAreaYOffset": 0,
+      "pearlFlatShopAreaYOffset": 0
+    },
+    "supplyWaypoints": true,
+    "supplyWaypointsConfig": {
+      "supplyWaypointRenderStyle": "SOLID",
+      "supplyWaypointColor": -1677659649,
+      "supplyWaypointBoxSize": 1.0,
+      "hideSupplyCrate": false,
+      "hideSupplyNametags": true,
+      "supplyHitBox": true,
+      "supplyInteractionBoxColor": 1510004735,
+      "supplyInteractionBoxRange": true,
+      "supplyInteractionBoxInRangeColor": -1778319487,
+      "supplyPullCircle": true,
+      "supplyPullCircleColor": 1610547200,
+      "supplyPullCircleBobberRange": true,
+      "supplyPullCircleActiveColor": -1772748971,
+      "supplyArmorStandDebug": true,
+      "supplyArmorStandDebugColor": -1258334721,
+      "supplyWaypointStyle": "HEXAGON"
+    },
+    "etherwarpWaypoints": true,
+    "etherwarpWaypointsConfig": {
+      "etherwarpWaypointRenderStyle": "TOP",
+      "etherwarpWaypointColor": -1275002881,
+      "etherwarpWaypointSize": 0,
+      "etherwarpWaypointText": true,
+      "etherwarpWaypointTextPosition": "BELOW",
+      "etherwarpWaypointTextScale": 0.06083702,
+      "etherwarpWaypointTextColor": -2304,
+      "etherwarpWaypointDynamicRender": true,
+      "etherwarpWaypointDynamicActiveColor": -598343851,
+      "etherwarpWaypointDynamicInactiveColor": -1761651371,
+      "etherwarpWaypointTracer": false
+    },
+    "pileWaypoints": true,
+    "pileWaypointsConfig": {
+      "pileWaypointNames": true,
+      "pileWaypointNameColor": -1,
+      "normalPileColor": 889192447,
+      "noPrePileColor": 838926224,
+      "placeAreaHitbox": true,
+      "placeAreaHitboxThroughWalls": false,
+      "placeAreaHitboxColor": -1279983787,
+      "placeAreaHitboxActiveColor": -589483
+    },
+    "cratePriority": true,
+    "cratePriorityConfig": {
+      "cratePriorityColor": "GREEN",
+      "cratePriorityDurationSeconds": 6,
+      "cratePriorityAnimation": "FADE",
+      "cratePrioritySound": true
+    },
+    "supplyGiantHitboxAlert": true,
+    "supplyGiantHitboxConfig": {
+      "supplyGiantHitboxTitle": true,
+      "supplyGiantHitboxStyle": "BOTH",
+      "supplyGiantHitboxAlwaysNearby": false,
+      "supplyGiantHitboxNearbyRange": 5
+    },
+    "supplyPlacementEfficiency": false,
+    "supplyRecoverMessage": true,
+    "noPreAlert": true,
+    "secondSupplyAlert": true,
+    "supplyGiantHitboxTitle": true,
+    "supplyGiantHitboxStyle": "BOTH"
+  },
+  "Phase 2 - Build": {
+    "freshTimers": false,
+    "freshTimesTitleColor": "AQUA",
+    "buildProgressOverlay": false,
+    "simpleBuildProgressOverlay": true,
+    "buildStartCountdownOverlay": true,
+    "freshCountdown": true,
+    "fireVeilOverlay": false,
+    "fireVeilOverlayConfig": {
+      "render": "CIRCLE",
+      "renderColor": -922768896,
+      "renderThroughWalls": false,
+      "abilityCountdown": true,
+      "soundWhenRecast": true
+    },
+    "buildHelper": true,
+    "buildWaypointsOpacity": 0.3,
+    "buildHelperOnSuppliesDone": true,
+    "buildHelperSuppliesDoneColor": -5767168,
+    "hideDefaultBuildPileText": true,
+    "hideDefaultBuildPileTextConfig": {
+      "progress": true,
+      "sneakPunch": true,
+      "supplyPile": false
+    },
+    "teamHighlight": true,
+    "teamHighlightColor": -784092387,
+    "freshHighlightIndependent": true,
+    "freshHighlightColor": -16713985,
+    "elleHighlightConfig": {
+      "elleHighlight": true,
+      "elleHighlightColor": -1409330349,
+      "elleHighlightStyle": "OUTLINE"
+    },
+    "freshMessage": true,
+    "cleanBallistaBuildSounds": false,
+    "replaceBallistaBuildSound": false
+  },
+  "Phase 3 - Stun": {
+    "eatenTimer": true,
+    "eatenTimerConfig": {
+      "timerType": "TIMER_SECONDS",
+      "startMode": "BLINDNESS_EFFECT",
+      "hideDefaultCountdown": false
+    },
+    "kuudraHealthDisplay": true,
+    "kuudraHealthWidgetConfig": {
+      "renderHealthOnly": true,
+      "highPercentageColor": -11141291,
+      "midPercentageColor": -171,
+      "lowPercentageColor": -22016,
+      "criticalPercentageColor": -43691
+    },
+    "kuudraHealth": true,
+    "kuudraHealthColorConfig": {
+      "high": -11141291,
+      "mid": -171,
+      "low": -22016,
+      "critical": -43691
+    },
+    "stunWaypoints": true,
+    "stunWaypointColor": -939461121,
+    "stunWaypointStyle": "OUTLINE",
+    "stunWaypointBlock": "LEFT_POD",
+    "dpsWaypoint": true,
+    "dpsWaypointConfig": {
+      "dpsWaypointColor": -939458561,
+      "dpsWaypointShowText": false,
+      "dpsWaypointTextSize": 0.05
+    },
+    "skipWaypoint": true,
+    "skipWaypointConfig": {
+      "skipWaypointColor": -939458561,
+      "skipWaypointShowText": false,
+      "skipWaypointTextSize": 0.05,
+      "skipWaypointTracer": false,
+      "skipWaypointTracerColor": -1275002881
+    },
+    "kuudraHitbox": {
+      "kuudraHitboxColor": -402718206,
+      "kuudraHitboxStyle": "OUTLINE"
+    },
+    "blockUselessPerks": true,
+    "blockPickobulus": true
+  },
+  "Phase 4 - Boss Fight": {
+    "rendDamageAlert": false,
+    "rendDamageTracking": "INDIVIDUAL",
+    "kuudraDirectionAlert": true,
+    "iceSprayAlert": false,
+    "backboneAlert": false,
+    "backboneAlertSound": true,
+    "backboneAdvanceTicks": 0,
+    "dangerZoneAlert": false,
+    "kuudraDistanceDisplay": false,
+    "kuudraDistanceConfig": {
+      "throwBoneAlert": true,
+      "greenMinDistance": 12.0,
+      "greenMaxDistance": 14.0
+    },
+    "ichorPoolArea": true,
+    "hideDamageTitle": true,
+    "kuudraDistanceThrowBoneTitle": true
+  },
+  "_splitsDarkAquaMigrationV1": true
+}

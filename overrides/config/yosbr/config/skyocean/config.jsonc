@@ -49,7 +49,7 @@
         "bobberTime": false,
         "hideOtherBobbers": false,
         "hotspot": {
-            "warning": true,
+            "warning": false,
             "circleSurface": false,
             "circleOutline": false,
             "circleColumn": false,
@@ -144,6 +144,7 @@
             "editorTheme": "DARK"
         },
         "minionHelper": true,
+        "accessoriesHelper": true,
         // Valid Values: MAXED, UPGRADE, UPGRADEABLE, MISSING, DUPLICATE, DOWNGRADE
         "disabledAccessoryIcons": [
             "MAXED"

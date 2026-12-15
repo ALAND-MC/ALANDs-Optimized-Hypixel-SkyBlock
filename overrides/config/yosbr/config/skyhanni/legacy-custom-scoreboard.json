@@ -1,0 +1,167 @@
+{
+  "enabled": false,
+  "scoreboardEntries": [
+    "TITLE",
+    "LOBBY_CODE",
+    "EMPTY_LINE",
+    "DATE",
+    "TIME",
+    "ISLAND",
+    "PLAYER_AMOUNT",
+    "LOCATION",
+    "VISITING",
+    "PROFILE",
+    "EMPTY_LINE2",
+    "PURSE",
+    "MOTES",
+    "BANK",
+    "BITS",
+    "COPPER",
+    "SOWDUST",
+    "GEMS",
+    "HEAT",
+    "COLD",
+    "NORTH_STARS",
+    "SOULFLOW",
+    "EMPTY_LINE3",
+    "EVENTS",
+    "COOKIE",
+    "QUIVER",
+    "POWER",
+    "TUNING",
+    "EMPTY_LINE4",
+    "OBJECTIVE",
+    "SLAYER",
+    "POWDER",
+    "MAYOR",
+    "PARTY",
+    "FOOTER",
+    "EXTRA"
+  ],
+  "display": {
+    "alignment": {
+      "horizontalAlignment": "RIGHT",
+      "verticalAlignment": "CENTER",
+      "margin": 0
+    },
+    "arrow": {
+      "arrowAmountDisplay": "NUMBER",
+      "colorArrowAmount": false
+    },
+    "chunkedStats": {
+      "chunkedStats": [
+        "PURSE",
+        "MOTES",
+        "BANK",
+        "BITS",
+        "COPPER",
+        "SOWDUST",
+        "GEMS",
+        "HEAT",
+        "COLD",
+        "NORTH_STARS"
+      ],
+      "maxStatsPerLine": 3
+    },
+    "events": {
+      "eventEntries": [
+        "VOTING",
+        "SERVER_CLOSE",
+        "DUNGEONS",
+        "KUUDRA",
+        "DOJO",
+        "DARK_AUCTION",
+        "JACOB_CONTEST",
+        "JACOB_MEDALS",
+        "GALATEA",
+        "TRAPPER",
+        "GARDEN",
+        "FLIGHT_DURATION",
+        "NEW_YEAR",
+        "WINTER",
+        "SPOOKY",
+        "BROODMOTHER",
+        "MINING_EVENTS",
+        "DAMAGE",
+        "MAGMA_BOSS",
+        "CARNIVAL",
+        "RIFT",
+        "ESSENCE",
+        "ACTIVE_TABLIST_EVENTS",
+        "REDSTONE",
+        "SAFARI"
+      ],
+      "showAllActiveEvents": true
+    },
+    "maxwell": {
+      "showMagicalPower": true,
+      "compactTuning": false,
+      "tuningAmount": 2
+    },
+    "mayor": {
+      "showMayorPerks": true,
+      "showTimeTillNextMayor": true,
+      "showExtraMayor": true
+    },
+    "party": {
+      "maxPartyList": 4,
+      "showPartyEverywhere": false,
+      "showPartyLeader": true
+    },
+    "titleAndFooter": {
+      "alignTitle": "CENTER",
+      "customTitle": "\u0026\u00266\u0026\u0026lSKYBLOCK",
+      "useCustomTitle": true,
+      "useCustomTitleOutsideSkyBlock": false,
+      "alignFooter": "LEFT",
+      "customFooter": "\u0026\u0026ewww.hypixel.net",
+      "customAlphaFooter": "\u0026\u0026ealpha.hypixel.net"
+    },
+    "hideVanillaScoreboard": true,
+    "showNumberDifference": false,
+    "useCustomLines": true,
+    "showUnclaimedBits": false,
+    "showMaxIslandPlayers": true,
+    "powderDisplay": "AVAILABLE",
+    "numberFormat": "LONG",
+    "numberDisplayFormat": "TEXT_COLOR_NUMBER",
+    "skyblockTime24hFormat": false,
+    "skyblockTimeExactMinutes": false,
+    "dateInLobbyCode": true,
+    "dateFormat": "US_SLASH_MMDDYYYY",
+    "lineSpacing": 10,
+    "textAlignment": "LEFT",
+    "showProfileName": false,
+    "cacheScoreboardOnIslandSwitch": false
+  },
+  "background": {
+    "enabled": true,
+    "color": "0:80:0:0:0",
+    "borderSize": 5,
+    "roundedCornerSmoothness": 10,
+    "outline": {
+      "enabled": false,
+      "thickness": 5,
+      "blur": 0.7,
+      "colorTop": "0:255:175:89:255",
+      "colorBottom": "0:255:127:237:255"
+    },
+    "useCustomBackgroundImage": false,
+    "customBackgroundImageOpacity": 100
+  },
+  "informationFiltering": {
+    "hideEmptyLines": true,
+    "hideConsecutiveEmptyLines": true,
+    "hideEmptyLinesAtTopAndBottom": true,
+    "hideIrrelevantLines": true
+  },
+  "unknownLinesWarning": true,
+  "position": {
+    "x": 519,
+    "y": 50,
+    "scale": 1.0,
+    "centerX": false,
+    "centerY": true,
+    "ignoreCustomScale": false
+  }
+}

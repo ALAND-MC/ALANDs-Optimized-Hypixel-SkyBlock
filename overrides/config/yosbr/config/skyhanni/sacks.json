@@ -30,7 +30,7 @@
               "status": "CORRECT"
             },
             "COMPOST": {
-              "amount": 492,
+              "amount": 544,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -130,7 +130,7 @@
               "status": "CORRECT"
             },
             "BLAZE_ROD": {
-              "amount": 22778,
+              "amount": 22874,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -170,7 +170,7 @@
               "status": "CORRECT"
             },
             "GHAST_TEAR": {
-              "amount": 525,
+              "amount": 529,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -245,7 +245,7 @@
               "status": "CORRECT"
             },
             "QUARTZ": {
-              "amount": 55489,
+              "amount": 55511,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -280,7 +280,7 @@
               "status": "CORRECT"
             },
             "SULPHUR_ORE": {
-              "amount": 53254,
+              "amount": 53284,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -320,7 +320,7 @@
               "status": "CORRECT"
             },
             "ANCIENT_CLAW": {
-              "amount": 9386,
+              "amount": 16768,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -345,7 +345,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_ANCIENT_CLAW": {
-              "amount": 1514,
+              "amount": 1963,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -375,12 +375,12 @@
               "status": "CORRECT"
             },
             "GREEN_GIFT": {
-              "amount": 1747,
+              "amount": 1772,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "GRIFFIN_FEATHER": {
-              "amount": 741,
+              "amount": 973,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -390,7 +390,7 @@
               "status": "CORRECT"
             },
             "ICE_HUNK": {
-              "amount": 996,
+              "amount": 948,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -400,7 +400,7 @@
               "status": "CORRECT"
             },
             "MYTHOS_FRAGMENT": {
-              "amount": 289,
+              "amount": 326,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -450,7 +450,7 @@
               "status": "CORRECT"
             },
             "WALNUT": {
-              "amount": 574,
+              "amount": 570,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -460,7 +460,7 @@
               "status": "CORRECT"
             },
             "WHITE_GIFT": {
-              "amount": 3553,
+              "amount": 3549,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -470,7 +470,7 @@
               "status": "CORRECT"
             },
             "RED_GIFT": {
-              "amount": 0,
+              "amount": 7,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -485,12 +485,12 @@
               "status": "CORRECT"
             },
             "ALLIGATOR_SKIN": {
-              "amount": 3,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "BLUE_RING": {
-              "amount": 5,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -505,7 +505,7 @@
               "status": "CORRECT"
             },
             "BUSTED_BELT_BUCKLE": {
-              "amount": 2,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -515,12 +515,12 @@
               "status": "CORRECT"
             },
             "CHUM": {
-              "amount": 12058,
+              "amount": 12370,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CLAY_BALL": {
-              "amount": 33679,
+              "amount": 33849,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -535,17 +535,17 @@
               "status": "CORRECT"
             },
             "HALF_EATEN_MUSHROOM": {
-              "amount": 3568,
+              "amount": 3354,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "INK_SACK": {
-              "amount": 14541,
+              "amount": 71,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "WATER_LILY": {
-              "amount": 5842,
+              "amount": 83,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -555,37 +555,37 @@
               "status": "CORRECT"
             },
             "PRISMARINE_CRYSTALS": {
-              "amount": 1871,
+              "amount": 2863,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "PRISMARINE_SHARD": {
-              "amount": 7736,
+              "amount": 8696,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "RAW_FISH-3": {
-              "amount": 2257,
+              "amount": 81,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "RAW_FISH": {
-              "amount": 138,
+              "amount": 96,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "RAW_FISH-1": {
-              "amount": 31871,
+              "amount": 16,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "RUSTY_COIN": {
-              "amount": 8,
+              "amount": 4,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "SPONGE": {
-              "amount": 31,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -595,7 +595,7 @@
               "status": "CORRECT"
             },
             "RAW_FISH-2": {
-              "amount": 14828,
+              "amount": 7,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -605,32 +605,32 @@
               "status": "CORRECT"
             },
             "COAL": {
-              "amount": 7982,
+              "amount": 9406,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "COBBLESTONE": {
-              "amount": 38887,
+              "amount": 38862,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "DIAMOND": {
-              "amount": 35176,
+              "amount": 36069,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "EMERALD": {
-              "amount": 9822,
+              "amount": 14216,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENDER_STONE": {
-              "amount": 38878,
+              "amount": 38825,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "FLINT": {
-              "amount": 38810,
+              "amount": 38870,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -640,7 +640,7 @@
               "status": "CORRECT"
             },
             "GOLD_INGOT": {
-              "amount": 10246,
+              "amount": 732,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -660,22 +660,22 @@
               "status": "CORRECT"
             },
             "IRON_INGOT": {
-              "amount": 142,
+              "amount": 146,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "INK_SACK-4": {
-              "amount": 38941,
+              "amount": 38960,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "MITHRIL_ORE": {
-              "amount": 38932,
+              "amount": 38868,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "OBSIDIAN": {
-              "amount": 33900,
+              "amount": 33905,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -690,12 +690,12 @@
               "status": "CORRECT"
             },
             "REDSTONE": {
-              "amount": 38849,
+              "amount": 119,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "SAND": {
-              "amount": 8627,
+              "amount": 141,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -740,47 +740,47 @@
               "status": "CORRECT"
             },
             "DUNG": {
-              "amount": 2982,
+              "amount": 3218,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ETHEREAL_VINE": {
-              "amount": 17719,
+              "amount": 17781,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "FERMENTO": {
-              "amount": 1372,
+              "amount": 1373,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "FINE_FLOUR": {
-              "amount": 421,
+              "amount": 430,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "HELIANTHUS": {
-              "amount": 71,
+              "amount": 72,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "HONEY_JAR": {
-              "amount": 4,
+              "amount": 745,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "JELLY": {
-              "amount": 1210,
+              "amount": 1429,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "PLANT_MATTER": {
-              "amount": 993,
+              "amount": 1213,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CHEESE_FUEL": {
-              "amount": 3245,
+              "amount": 3476,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -810,7 +810,7 @@
               "status": "CORRECT"
             },
             "GOLDEN_TOOTH": {
-              "amount": 0,
+              "amount": 889,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -860,7 +860,7 @@
               "status": "CORRECT"
             },
             "REVENANT_VISCERA": {
-              "amount": 7,
+              "amount": 2,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -905,12 +905,12 @@
               "status": "CORRECT"
             },
             "WOLF_TOOTH": {
-              "amount": 471,
+              "amount": 875,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "BIOFUEL": {
-              "amount": 54,
+              "amount": 77,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -925,7 +925,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_COAL": {
-              "amount": 2300,
+              "amount": 2301,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -935,12 +935,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_COBBLESTONE": {
-              "amount": 2661,
+              "amount": 3436,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_DIAMOND": {
-              "amount": 1300,
+              "amount": 1301,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -950,7 +950,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_EMERALD": {
-              "amount": 1816,
+              "amount": 1817,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -960,12 +960,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_ENDSTONE": {
-              "amount": 2363,
+              "amount": 2369,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_FLINT": {
-              "amount": 1163,
+              "amount": 1164,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -990,7 +990,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_GOLD": {
-              "amount": 101312,
+              "amount": 114693,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1010,12 +1010,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_IRON": {
-              "amount": 574,
+              "amount": 83,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_LAPIS_LAZULI": {
-              "amount": 2054,
+              "amount": 2366,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1025,7 +1025,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_MITHRIL": {
-              "amount": 3937,
+              "amount": 3940,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1050,7 +1050,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_OBSIDIAN": {
-              "amount": 181,
+              "amount": 183,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1075,17 +1075,17 @@
               "status": "CORRECT"
             },
             "ENCHANTED_REDSTONE_BLOCK": {
-              "amount": 0,
+              "amount": 128,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_REDSTONE": {
-              "amount": 2571,
+              "amount": 123,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_SAND": {
-              "amount": 62,
+              "amount": 61,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1295,7 +1295,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_BONE": {
-              "amount": 2742,
+              "amount": 2662,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1305,7 +1305,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_ENDER_PEARL": {
-              "amount": 8899,
+              "amount": 9104,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1325,12 +1325,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_MAGMA_CREAM": {
-              "amount": 1770,
+              "amount": 1620,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_ROTTEN_FLESH": {
-              "amount": 1942,
+              "amount": 1943,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1340,12 +1340,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_SLIME_BALL": {
-              "amount": 52,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_SPIDER_EYE": {
-              "amount": 39,
+              "amount": 36,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1625,7 +1625,7 @@
               "status": "CORRECT"
             },
             "FIG_LOG": {
-              "amount": 29716,
+              "amount": 30881,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1655,7 +1655,7 @@
               "status": "CORRECT"
             },
             "MANGROVE_LOG": {
-              "amount": 38846,
+              "amount": 38833,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1690,7 +1690,7 @@
               "status": "CORRECT"
             },
             "STICK": {
-              "amount": 26,
+              "amount": 29,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1705,7 +1705,7 @@
               "status": "CORRECT"
             },
             "TENDER_WOOD": {
-              "amount": 7354,
+              "amount": 7357,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1770,37 +1770,37 @@
               "status": "CORRECT"
             },
             "AGGOURDIAN": {
-              "amount": 3,
+              "amount": 5,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "BOTROOT": {
-              "amount": 1,
+              "amount": 4,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CACTUS_FLOWER": {
-              "amount": 137,
+              "amount": 138,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CANE_KNOT": {
-              "amount": 27,
+              "amount": 33,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CARROT_ZEST": {
-              "amount": 29,
+              "amount": 38,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CORNUCOPIA": {
-              "amount": 10,
+              "amount": 12,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "CRYSTALIZED_MOONLIGHT": {
-              "amount": 9,
+              "amount": 10,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1810,17 +1810,17 @@
               "status": "CORRECT"
             },
             "DESIGNER_COFFEE_BEANS": {
-              "amount": 38,
+              "amount": 40,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "FEASTFUNGUS": {
-              "amount": 13,
+              "amount": 34,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "FLORAL_GELATIN": {
-              "amount": 13,
+              "amount": 14,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -1830,7 +1830,7 @@
               "status": "CORRECT"
             },
             "SALTED_SUNFLOWER_SEEDS": {
-              "amount": 22,
+              "amount": 23,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2020,7 +2020,7 @@
               "status": "CORRECT"
             },
             "BONE": {
-              "amount": 46970,
+              "amount": 47800,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2030,32 +2030,32 @@
               "status": "CORRECT"
             },
             "ENDER_PEARL": {
-              "amount": 12372,
+              "amount": 16635,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "SULPHUR": {
-              "amount": 3455,
+              "amount": 3463,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ROTTEN_FLESH": {
-              "amount": 58472,
+              "amount": 59247,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "SLIME_BALL": {
-              "amount": 19830,
+              "amount": 14003,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "SPIDER_EYE": {
-              "amount": 13150,
+              "amount": 13267,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "STRING": {
-              "amount": 50011,
+              "amount": 50132,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2235,7 +2235,7 @@
               "status": "CORRECT"
             },
             "OBFUSCATED_FISH_1_BRONZE": {
-              "amount": 23,
+              "amount": 25,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2405,7 +2405,7 @@
               "status": "CORRECT"
             },
             "LOTUS": {
-              "amount": 1622,
+              "amount": 1673,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2420,7 +2420,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_CLAY_BALL": {
-              "amount": 612,
+              "amount": 613,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2440,12 +2440,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_INK_SACK": {
-              "amount": 69,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_WATER_LILY": {
-              "amount": 1,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2465,12 +2465,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_RAW_FISH": {
-              "amount": 3410,
+              "amount": 3595,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_RAW_SALMON": {
-              "amount": 3068,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2480,7 +2480,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_CLOWNFISH": {
-              "amount": 25,
+              "amount": 8,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2665,12 +2665,12 @@
               "status": "CORRECT"
             },
             "HELIX_LOG": {
-              "amount": 38865,
+              "amount": 38816,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "HONEYCOMB": {
-              "amount": 66,
+              "amount": 475,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2715,7 +2715,7 @@
               "status": "CORRECT"
             },
             "FISH_BAIT": {
-              "amount": 16,
+              "amount": 48,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2775,12 +2775,12 @@
               "status": "CORRECT"
             },
             "TREASURE_BAIT": {
-              "amount": 62,
+              "amount": 51,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "WHALE_BAIT": {
-              "amount": 142,
+              "amount": 52,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2905,27 +2905,27 @@
               "status": "CORRECT"
             },
             "VINYL_BUZZIN_BEATS": {
-              "amount": 4,
-              "lastChange": 0,
-              "status": "CORRECT"
-            },
-            "VINYL_CICADA_SYMPHONY": {
-              "amount": 3,
-              "lastChange": 0,
-              "status": "CORRECT"
-            },
-            "VINYL_CRICKET_CHOIR": {
               "amount": 12,
               "lastChange": 0,
               "status": "CORRECT"
             },
+            "VINYL_CICADA_SYMPHONY": {
+              "amount": 6,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "VINYL_CRICKET_CHOIR": {
+              "amount": 25,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
             "VINYL_DYNAMITES": {
-              "amount": 1,
+              "amount": 3,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_EARTHWORM_ENSEMBLE": {
-              "amount": 1,
+              "amount": 4,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2935,37 +2935,37 @@
               "status": "CORRECT"
             },
             "VINYL_IMAGINE_DRAGONFLIES": {
-              "amount": 2,
+              "amount": 5,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_BEETLE": {
-              "amount": 2,
+              "amount": 3,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_PRAY_FOR_ME": {
-              "amount": 3,
+              "amount": 4,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_PRETTY_FLY": {
-              "amount": 2,
+              "amount": 7,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_RODENT_REVOLUTION": {
-              "amount": 3,
+              "amount": 9,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_SLOW_AND_GROOVY": {
-              "amount": 25,
+              "amount": 52,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "VINYL_WINGS_OF_HARMONY": {
-              "amount": 26,
+              "amount": 53,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2980,12 +2980,12 @@
               "status": "CORRECT"
             },
             "SOUL_STRING": {
-              "amount": 0,
+              "amount": 512,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "EGG": {
-              "amount": 426,
+              "amount": 428,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2995,7 +2995,7 @@
               "status": "CORRECT"
             },
             "LEATHER": {
-              "amount": 137,
+              "amount": 1130,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -3010,7 +3010,7 @@
               "status": "CORRECT"
             },
             "RAW_BEEF": {
-              "amount": 1114,
+              "amount": 2130,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -3020,7 +3020,7 @@
               "status": "CORRECT"
             },
             "MUTTON": {
-              "amount": 95,
+              "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -3370,6 +3370,116 @@
               "status": "CORRECT"
             },
             "WETLANDS_FROG_SILVER": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "COMMON_BAIT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "MYTHIC_BAIT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "RARE_BAIT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "UNCOMMON_BAIT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "GLISTENING_SCALE": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "HYDRA_HEART": {
+              "amount": 3,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "INK_SPLAT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "LEECH_SUCKER": {
+              "amount": 27,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "SOGGY_SKULL": {
+              "amount": 14,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "WALKER_SCUTE": {
+              "amount": 31,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "ENCHANTED_COPPER_BLOCK": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "ENCHANTED_COPPER_INGOT": {
+              "amount": 33,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "ENCHANTED_GLASS": {
+              "amount": 3,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "COPPER_INGOT": {
+              "amount": 32,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "ENCHANTED_COOKED_PUFFERFISH": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "ENCHANTED_COOKED_TROPICAL_FISH": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "ENCHANTED_INK_PUDDLE": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "INFERNO_FRAGMENT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "REVENANT_FRAGMENT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "SVEN_FRAGMENT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "TARANTULA_FRAGMENT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "CORRECT"
+            },
+            "VOIDGLOOM_FRAGMENT": {
               "amount": 0,
               "lastChange": 0,
               "status": "CORRECT"

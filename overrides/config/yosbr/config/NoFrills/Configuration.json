@@ -211,30 +211,9 @@
     "enabled": false
   },
   "chatRules": {
-    "enabled": true,
+    "enabled": false,
     "data": {
-      "rules": [
-        {
-          "name": "Hide Bobby Message",
-          "match": "[Bobby] This world contains data from an old version of Minecraft. Run `/bobby upgrade` to upgrade it.",
-          "enabled": true,
-          "caseSensitive": false,
-          "matchType": "Equals",
-          "cancel": true,
-          "title": "",
-          "titleFadeIn": 0,
-          "titleStay": 30,
-          "titleFadeOut": 10,
-          "customTitle": "",
-          "customTitleStay": 40,
-          "sound": "",
-          "soundVolume": 1.0,
-          "soundPitch": 1.0,
-          "titleVanilla": true,
-          "classFilterList": [],
-          "islandFilterList": []
-        }
-      ]
+      "rules": []
     }
   },
   "chatTweaks": {
@@ -384,10 +363,15 @@
   },
   "streamerMode": {
     "baseName": "nostrils-{}{}{}{}",
-    "enabled": false
+    "enabled": false,
+    "lobbyReplacement": "[REDACTED]",
+    "currentNick": ""
   },
   "experimentSolver": {
-    "enabled": false
+    "enabled": false,
+    "chronomatron": false,
+    "ultrasequencer": false,
+    "superpairs": false
   },
   "calendarDate": {
     "enabled": false
@@ -604,7 +588,7 @@
     "enabled": false
   },
   "bossHighlight": {
-    "enabled": false
+    "enabled": true
   },
   "pillarAlert": {
     "enabled": false
@@ -707,7 +691,8 @@
     "enabled": false
   },
   "phantomleafSolver": {
-    "enabled": false
+    "enabled": false,
+    "correctThreshold": 2
   },
   "muteComposter": {
     "enabled": false
@@ -786,5 +771,9 @@
   },
   "noSlayerBossParticles": {
     "enabled": false
+  },
+  "slayerCocoonTimerElement": {
+    "scale": 1.0,
+    "gridPrecision": 5
   }
 }

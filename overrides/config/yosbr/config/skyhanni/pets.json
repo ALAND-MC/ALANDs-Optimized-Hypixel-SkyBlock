@@ -6,7 +6,7 @@
           "pets": [
             {
               "petInternalName": "RABBIT;5",
-              "exp": 4.84723215E7,
+              "exp": 4.88305434E7,
               "uuid": "50dc765b-bdaa-4993-934f-3bf11d407909"
             },
             {
@@ -87,13 +87,13 @@
             {
               "petInternalName": "GOLDEN_DRAGON;4",
               "heldItemInternalName": "MINOS_RELIC",
-              "exp": 2.246437414E8,
+              "exp": 2.247203894719996E8,
               "uuid": "247b2800-ad4f-4e15-bc56-00f70744e29e"
             },
             {
               "petInternalName": "AMMONITE;4",
               "heldItemInternalName": "BURNT_TEXTS",
-              "exp": 1.848711798E8,
+              "exp": 1.852701282E8,
               "uuid": "29105f0d-7343-4896-b39d-a6541a8d656b"
             },
             {
@@ -125,12 +125,6 @@
               "heldItemInternalName": "PET_ITEM_FARMING_SKILL_BOOST_RARE",
               "exp": 2.5670848337271903E7,
               "uuid": "174e6eed-5e35-4347-a065-6fa1dd84454e"
-            },
-            {
-              "petInternalName": "DOLPHIN;4",
-              "heldItemInternalName": "WASHED_UP_SOUVENIR",
-              "exp": 3.861753749937977E7,
-              "uuid": "28767b91-1fb9-4da8-9851-bd3456e3db84"
             },
             {
               "petInternalName": "EERIE;4",
@@ -183,7 +177,7 @@
             {
               "petInternalName": "GRIFFIN;5",
               "heldItemInternalName": "FOUR_EYED_FISH",
-              "exp": 6.85300797E7,
+              "exp": 7.151200309333333E7,
               "uuid": "f060c493-7777-4048-8741-0fdae0cbde4f"
             },
             {
@@ -313,7 +307,7 @@
             {
               "petInternalName": "SCATHA;4",
               "heldItemInternalName": "PET_ITEM_QUICK_CLAW",
-              "exp": 3.298063648E8,
+              "exp": 3.301289835E8,
               "uuid": "4223e26a-a341-43c6-a69e-41350d38ffc2"
             },
             {
@@ -459,7 +453,7 @@
             {
               "petInternalName": "ROSE_DRAGON;4",
               "heldItemInternalName": "POIGNANT_LUCKY_CLOVER",
-              "exp": 3.970521662E8,
+              "exp": 4.022039847E8,
               "uuid": "c2911091-0dac-41fa-8876-b676c669b039"
             },
             {
@@ -483,7 +477,7 @@
             {
               "petInternalName": "GOLDEN_DRAGON;4",
               "heldItemInternalName": "PET_ITEM_COMBAT_SKILL_BOOST_EPIC",
-              "exp": 1.0643333017054217E8,
+              "exp": 1.068666779E8,
               "uuid": "f725eeaa-c149-4f88-9ead-0106b31c0679"
             },
             {
@@ -503,10 +497,22 @@
               "heldItemInternalName": "PET_ITEM_FARMING_SKILL_BOOST_RARE",
               "exp": 2.66528798E7,
               "uuid": "7fc0af79-da2b-4451-b707-b9e0faa77078"
+            },
+            {
+              "petInternalName": "GOLD_GOLEM;7",
+              "heldItemInternalName": "ALL_SKILLS_SUPER_BOOST",
+              "exp": 2267916.8,
+              "uuid": "627432c4-cfb0-42fc-86fa-f0b986a0c691"
+            },
+            {
+              "petInternalName": "COPPER_GOLEM;4",
+              "heldItemInternalName": "ORE_LASER",
+              "exp": 668526.5676272556,
+              "uuid": "8a324ad5-08be-47ab-8b39-5ec6fa495446"
             }
           ],
           "expSharePets": [
-            "f725eeaa-c149-4f88-9ead-0106b31c0679",
+            "8a324ad5-08be-47ab-8b39-5ec6fa495446",
             null,
             null
           ]

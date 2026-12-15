@@ -9,7 +9,7 @@
   },
   {
     "name": "Kuudra Info",
-    "enabled": true,
+    "enabled": false,
     "settings": {
       "Highlight Kuudra": true,
       "Kuudra Color": "#FF5555FF",
@@ -19,6 +19,8 @@
       "Health Display": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -34,6 +36,8 @@
       "Progress GUI": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -48,12 +52,16 @@
       "Splits Display HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Current Split HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -95,10 +103,10 @@
       },
       "DungeonF5": {
         "§2Blood Open": 33.547,
-        "§bBlood Clear": 136.248,
-        "§dPortal Entry": 6.426,
-        "§4Cleared": 39.068,
-        "§1Total": 215.289
+        "§bBlood Clear": 52.294,
+        "§dPortal Entry": 4.663,
+        "§4Cleared": 22.57,
+        "§1Total": 113.968
       },
       "DungeonF6": {
         "§2Blood Open": 63.708,
@@ -149,6 +157,8 @@
       "Spirit Bear": {
         "x": 134,
         "y": 3,
+        "width": 0,
+        "height": 0,
         "scale": 0.89999974,
         "enabled": true
       },
@@ -194,7 +204,6 @@
       "Color Style": false,
       "Background Color": "#262626BF",
       "Render Scale": 1.0,
-      "On Key Release": false,
       "Mode": "CORNERS",
       "Top Left": "key.keyboard.1",
       "Top Right": "key.keyboard.2",
@@ -205,7 +214,8 @@
       "Healer": "key.keyboard.unknown",
       "Mage": "key.keyboard.unknown",
       "Tank": "key.keyboard.unknown",
-      "Leap Announce": true
+      "Leap Announce": true,
+      "Only Left Click": false
     }
   },
   {
@@ -224,6 +234,8 @@
       "Breaker Display": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -252,6 +264,7 @@
       "Send Mimic Message": true,
       "Send Prince Message": true,
       "Send Bat Message": true,
+      "Mark Trapped Chests": true,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -325,6 +338,8 @@
       "Quiver HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 1.0,
         "enabled": true
       },
@@ -395,6 +410,8 @@
       "Dungeon Map": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -415,9 +432,7 @@
       "Stop Melody Solver": false,
       "Melody Size": 1.5,
       "Rubix Mode": "FEWEST_CLICKS",
-      "First Click Prot": 500,
-      "Server Lag": false,
-      "Lag Protection Ticks": 8,
+      "Final Click Prot Time": 350,
       "Background": "#1A1A1AFF",
       "Panes": "#55FF55FF",
       "Rubix Text": "#FFFFFFFF",
@@ -516,15 +531,17 @@
   },
   {
     "name": "Dungeon Waypoints",
-    "enabled": false,
+    "enabled": true,
     "settings": {
       "Allow Edits": false,
       "Allow Text Edit": true,
       "Title Scale": 1.0,
       "Global Depth": false,
       "Editor HUD": {
-        "x": 10,
-        "y": 10,
+        "relX": 0.1923077,
+        "relY": 0.027624309,
+        "width": 294,
+        "height": 19,
         "scale": 2.0,
         "enabled": true
       },
@@ -558,6 +575,8 @@
       "Goldor Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -565,30 +584,48 @@
       "Storm Pad Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Storm Lightning Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Storm PY Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Storm Tick Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 1.0,
         "enabled": false
       },
       "Fire Freeze Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": false
+      },
+      "Server Lag Hud": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
         "scale": 1.0,
         "enabled": false
       },
@@ -641,6 +678,8 @@
       "Kuudra Tracker HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 1.0,
         "enabled": false
       },
@@ -663,7 +702,6 @@
     "enabled": false,
     "settings": {
       "Ping": 0,
-      "First Click Prot": false,
       "TermsimPBs": {},
       "Keybind": "key.keyboard.unknown"
     }
@@ -678,6 +716,8 @@
       "Dragon Timer HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -688,6 +728,7 @@
       "Send Dragon Spawned": true,
       "Send Ice Sprayed": true,
       "Dragon Health": true,
+      "No Hit Tint": true,
       "DragonPBs": {
         "Purple": 1.1,
         "Green": 1.8,
@@ -712,6 +753,8 @@
       "Invulnerability Timer": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -730,8 +773,10 @@
       "Show Bonzo Mask": true,
       "Show Phoenix Pet": true,
       "Invincibility Timer": {
-        "x": 130,
-        "y": 13,
+        "relX": 0.016313214,
+        "relY": 0.40668523,
+        "width": 28,
+        "height": 42,
         "scale": 0.99999976,
         "enabled": true
       },
@@ -763,6 +808,8 @@
       "Puzzle HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -819,6 +866,8 @@
       "Spring Boots": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -846,7 +895,7 @@
   },
   {
     "name": "Build Helper",
-    "enabled": true,
+    "enabled": false,
     "settings": {
       "Render on Ballista": false,
       "Unfinished Waypoints": true,
@@ -854,6 +903,8 @@
       "Build Helper": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -871,12 +922,16 @@
       "Room Secrets": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Full Hud": {
-        "x": 10,
-        "y": 133,
+        "relX": 0.018903593,
+        "relY": 0.34366927,
+        "width": 160,
+        "height": 19,
         "scale": 0.6999997,
         "enabled": true
       },
@@ -902,12 +957,14 @@
   },
   {
     "name": "Fresh Tools",
-    "enabled": true,
+    "enabled": false,
     "settings": {
       "Notify Fresh": true,
       "Fresh timer": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -931,6 +988,8 @@
       "Warp Cooldown": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1010,6 +1069,8 @@
       "Croesus Chest HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1029,6 +1090,8 @@
       "Performance HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -1052,6 +1115,8 @@
       "Blessing Display": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -1127,6 +1192,8 @@
       "Quiz Timer Hud": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1153,6 +1220,8 @@
       "Move HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1165,7 +1234,6 @@
       "Time Left": true,
       "Offset": 40,
       "Tick": 38,
-      "Interpolation": true,
       "Ping Offset": true,
       "Mob Box Offset": 0.0,
       "Watcher Bar": true,
@@ -1184,12 +1252,16 @@
       "Croesus Chest HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Chest Count HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1199,7 +1271,7 @@
   },
   {
     "name": "Pearl Waypoints",
-    "enabled": true,
+    "enabled": false,
     "settings": {
       "Dynamic Waypoints": false,
       "Dynamic Color": "#AA00AAFF",
@@ -1231,7 +1303,7 @@
   },
   {
     "name": "Supply Helper",
-    "enabled": true,
+    "enabled": false,
     "settings": {
       "Supplies Waypoints": true,
       "Supply Waypoint Color": "#FFFF55FF",
@@ -1276,55 +1348,69 @@
       "Separate Overflow Mana": true,
       "Hide 0 Overflow": true,
       "Show Icons": true,
+      "Health Color": "#FF5555FF",
       "Health HUD": {
         "x": 10,
         "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
-      "Health Color": "#FF5555FF",
-      "Mana HUD": {
-        "x": 10,
-        "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Mana Color": "#55FFFFFF",
-      "Overflow Mana HUD": {
+      "Mana HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Overflow Mana Color": "#00AAAAFF",
-      "Defense HUD": {
+      "Overflow Mana HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Defense Color": "#55FF55FF",
-      "Vitality HUD": {
+      "Defense HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Vitality Color": "#AA0000FF",
-      "EHP HUD": {
+      "Vitality HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "EHP color": "#00AA00FF",
-      "Speed HUD": {
+      "EHP HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Speed color": "#FFFFFFFF",
+      "Speed HUD": {
+        "x": 10,
+        "y": 10,
+        "width": 0,
+        "height": 0,
+        "scale": 2.0,
+        "enabled": false
+      },
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -1347,6 +1433,8 @@
       "Term Info": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 1.0,
         "enabled": false
       },
@@ -1375,6 +1463,7 @@
       "Chime Sound Pitch": 1.0,
       "Chime Sound Volume": 0.29999998,
       "Chime In Boss": false,
+      "Close Chest On Input": false,
       "Keybind": "key.keyboard.unknown"
     }
   }

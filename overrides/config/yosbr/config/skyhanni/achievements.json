@@ -1,0 +1,340 @@
+{
+  "achievements": {
+    "Expert Gardener": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Better Than Dev Achievement": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "100 grand arrows": {
+      "data": {
+        "achieved": false,
+        "progress": 122
+      }
+    },
+    "100 dice rolls": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Test Achievement": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "bestiary": {
+      "data": {
+        "achieved": true,
+        "progress": 511
+      }
+    },
+    "Blizzard": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Social Butterfly": {
+      "data": {
+        "achieved": false,
+        "progress": 2
+      }
+    },
+    "Found Cake Soul": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "chim v": {
+      "data": {
+        "achieved": true,
+        "progress": 0
+      }
+    },
+    "cookie fan": {
+      "data": {
+        "achieved": true,
+        "progress": 0
+      }
+    },
+    "Death Via Inq": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "small rng drop": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "egg layer": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Romeros Hotbar": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Triple Heavy Pearl": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "rabbit collector": {
+      "data": {
+        "achieved": false,
+        "progress": 98
+      }
+    },
+    "60b chocolate": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "ability master": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Hefty Items": {
+      "data": {
+        "achieved": true,
+        "progress": 0
+      }
+    },
+    "Double Jawbus": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "OFA Jerryseed": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Magic Sigma": {
+      "data": {
+        "achieved": true,
+        "progress": 2234
+      }
+    },
+    "npc sell limit": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "400 Pet Score": {
+      "data": {
+        "achieved": true,
+        "progress": 0
+      }
+    },
+    "Level 300 Pet": {
+      "data": {
+        "achieved": true,
+        "progress": 0
+      }
+    },
+    "Unmoveable": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Plead": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Recipe Unlocker": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Seal Bounces": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "20 items da": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Level 100 Skill": {
+      "data": {
+        "achieved": true,
+        "progress": 121
+      }
+    },
+    "Mythic Rock": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Mythic Dolphin": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "3m rng xp": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "10m rng xp": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Security Sloth": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "sowdust": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Spooky Double Points": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Weekly Cult": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "20 Chronomatron": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Double Trouble": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Strawberry Collector": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "High Level Gamer": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Contrib Achievement": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Contrib Friend": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Contrib Stranger": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Contrib Rejected": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Contrib Famous": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Very Special Bracket": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Hoe Level 1000": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "100 shaft": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "minion hopper": {
+      "data": {
+        "achieved": true,
+        "progress": 21239199
+      }
+    },
+    "Limbo Time": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    },
+    "Mote Collector": {
+      "data": {
+        "achieved": true,
+        "progress": 0
+      }
+    },
+    "Copy Error": {
+      "data": {
+        "achieved": false,
+        "progress": 0
+      }
+    }
+  }
+}

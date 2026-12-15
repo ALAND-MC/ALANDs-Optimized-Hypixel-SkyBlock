@@ -1,0 +1,128 @@
+{
+  "chestCounterWidget": {
+    "id": "chestCounterWidget",
+    "x": 595.5,
+    "y": 518.3524,
+    "scale": 1.4000008,
+    "anchor": "TOP_LEFT"
+  },
+  "kuudra_direction": {
+    "id": "kuudra_direction",
+    "x": 420.5,
+    "y": 132.0099,
+    "scale": 4.7999983,
+    "anchor": "TOP_LEFT"
+  },
+  "simpleBuildProgress": {
+    "id": "simpleBuildProgress",
+    "x": 435.0,
+    "y": 327.3326,
+    "scale": 2.2,
+    "anchor": "TOP_LEFT"
+  },
+  "kuudraHealth": {
+    "id": "kuudraHealth",
+    "x": 450.5,
+    "y": 20.094406,
+    "scale": 1.1,
+    "anchor": "TOP_LEFT"
+  },
+  "customSplits": {
+    "id": "customSplits",
+    "x": 5.0,
+    "y": 4.851834,
+    "scale": 1.2,
+    "anchor": "TOP_LEFT"
+  },
+  "chestValueWidget": {
+    "id": "chestValueWidget",
+    "x": 146.0,
+    "y": 165.46536,
+    "scale": 1.2,
+    "anchor": "TOP_LEFT"
+  },
+  "supplyTimerCountdownWidget": {
+    "id": "supplyTimerCountdownWidget",
+    "x": 414.0,
+    "y": 365.9712,
+    "scale": 1.6000001,
+    "anchor": "TOP_LEFT"
+  },
+  "eatenTimer": {
+    "id": "eatenTimer",
+    "x": 439.5,
+    "y": 209.30695,
+    "scale": 1.9000002,
+    "anchor": "TOP_LEFT"
+  },
+  "supplyProgress": {
+    "id": "supplyProgress",
+    "x": 306.5,
+    "y": 233.1178,
+    "scale": 3.0,
+    "anchor": "TOP_LEFT"
+  },
+  "kuudraProfitTrackerWidget": {
+    "id": "kuudraProfitTrackerWidget",
+    "x": -434.5,
+    "y": 271.59003,
+    "scale": 1.1,
+    "anchor": "TOP_CENTER"
+  },
+  "backbone_alert": {
+    "id": "backbone_alert",
+    "x": 307.0,
+    "y": 285.47922,
+    "scale": 3.0,
+    "anchor": "TOP_LEFT"
+  },
+  "crate_priority": {
+    "id": "crate_priority",
+    "x": 381.5,
+    "y": 98.82178,
+    "scale": 3.7999992,
+    "anchor": "TOP_LEFT"
+  },
+  "fireVeilOverlay": {
+    "id": "fireVeilOverlay",
+    "x": 438.0,
+    "y": 384.11987,
+    "scale": 1.5000001,
+    "anchor": "TOP_LEFT"
+  },
+  "kuudra_notifications": {
+    "id": "kuudra_notifications",
+    "x": 356.0,
+    "y": 62.594406,
+    "scale": 4.2999988,
+    "anchor": "TOP_LEFT"
+  },
+  "buildProgress": {
+    "id": "buildProgress",
+    "x": 27.5,
+    "y": 194.29778,
+    "scale": 1.0,
+    "anchor": "TOP_LEFT"
+  },
+  "supplyTimer": {
+    "id": "supplyTimer",
+    "x": 5.0,
+    "y": 135.0099,
+    "scale": 1.2,
+    "anchor": "TOP_LEFT"
+  },
+  "arrowTrackerWidget": {
+    "id": "arrowTrackerWidget",
+    "x": 278.5,
+    "y": 519.95636,
+    "scale": 1.1,
+    "anchor": "TOP_LEFT"
+  },
+  "freshers_timer": {
+    "id": "freshers_timer",
+    "x": 5.0,
+    "y": 228.41483,
+    "scale": 1.2,
+    "anchor": "TOP_LEFT"
+  }
+}

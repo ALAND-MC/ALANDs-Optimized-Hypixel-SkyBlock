@@ -1716,7 +1716,7 @@
     "skill": "Combat"
   },
   "rabbit godfather": {
-    "level": 1,
+    "level": 10,
     "rarity": "LEGENDARY",
     "enabled": true,
     "skill": "Global"
@@ -1842,7 +1842,7 @@
     "skill": "Global"
   },
   "queen snake": {
-    "level": 4,
+    "level": 10,
     "rarity": "LEGENDARY",
     "enabled": true,
     "skill": "Global"
@@ -1932,9 +1932,9 @@
     "skill": "Global"
   },
   "packrat": {
-    "level": 0,
+    "level": 10,
     "rarity": "UNCOMMON",
-    "enabled": false,
+    "enabled": true,
     "skill": "Mining"
   },
   "folf": {
@@ -1942,5 +1942,17 @@
     "rarity": "RARE",
     "enabled": true,
     "skill": "Combat"
+  },
+  "packmaster": {
+    "level": 0,
+    "rarity": "LEGENDARY",
+    "enabled": false,
+    "skill": "Combat"
+  },
+  "flora": {
+    "level": 10,
+    "rarity": "LEGENDARY",
+    "enabled": true,
+    "skill": "Farming"
   }
 }

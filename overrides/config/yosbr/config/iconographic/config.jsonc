@@ -1,6 +1,6 @@
 {
     // The version of the config file. Do not change this unless you know what you are doing.
-    "rconfig:version": 3,
+    "rconfig:version": 4,
     "enabled": true,
     "onlyInSkyblock": true,
     "hideVanillaTooltipData": true,
@@ -14,6 +14,7 @@
         "replaceNoRarityColor": false,
         // [Color Format: RGB]
         "customNoRarityColor": 16777215,
+        "separators": true,
         "shinyHolographic": true,
         "alignedStats": false,
         "colorStatName": false,
@@ -23,11 +24,11 @@
     "tags": {
         "rarity": true,
         "category": true,
+        "categoryModifier": false,
         "stars": true,
         "breakingPower": true,
         "furniture": true,
         "shardId": true,
-        "dungeonized": false,
         "pet": true,
         "petCandy": true
     },
@@ -46,6 +47,9 @@
         "drillComponents": true,
         "gemstoneSlots": true
     },
+    "farming": {
+        "toolLevelBar": true
+    },
     "fishing": {
         "rodParts": true
     },
@@ -63,6 +67,11 @@
         "smallEnchantText": true,
         "enchantNameBackground": false,
         "centerEnchantments": true,
-        "stackingProgress": true
+        "stackingProgress": true,
+        "ultimateEnchantmentColor": "{\"colors\":[16733695],\"direction\":\"RIGHT\",\"speed\":1}",
+        "normalEnchantmentColor": "{\"colors\":[4561919],\"direction\":\"RIGHT\",\"speed\":1}",
+        "lockedEnchantmentLevelColor": "{\"colors\":[11059154],\"direction\":\"RIGHT\",\"speed\":1}",
+        "normalEnchantmentLevelColor": "{\"colors\":[4561919],\"direction\":\"RIGHT\",\"speed\":1}",
+        "maxEnchantmentLevelColor": "{\"colors\":[16748544],\"direction\":\"RIGHT\",\"speed\":1}"
     }
 }

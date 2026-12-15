@@ -10,6 +10,7 @@
   "avoid_redundant_framebuffer_switching": true,
   "fix_slow_buffer_upload_on_apple_gpu": true,
   "batch_animated_item_updates": true,
+  "fast_gui_layer_lookup": true,
   "EXPERIMENTAL_INFO": "----- Experimental config values below (Rendering glitches may occur) -----",
   "experimental_disable_resource_pack_conflict_handling": false,
   "experimental_sign_text_buffering": false,

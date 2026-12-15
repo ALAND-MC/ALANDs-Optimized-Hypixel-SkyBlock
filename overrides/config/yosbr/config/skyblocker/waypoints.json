@@ -691,6 +691,163 @@
     "waypointType": "outline"
   },
   {
+    "name": "ma mow",
+    "island": "mining_1",
+    "waypoints": [
+      {
+        "pos": [
+          14,
+          89,
+          -283
+        ],
+        "name": "ma mow 1",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          13,
+          83,
+          -254
+        ],
+        "name": "ma mow 2",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          -22,
+          79,
+          -272
+        ],
+        "name": "ma mow 3",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          -8,
+          91,
+          -242
+        ],
+        "name": "ma mow 4",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          0,
+          73,
+          -266
+        ],
+        "name": "ma mow 5",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          17,
+          65,
+          -280
+        ],
+        "name": "ma mow 6",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          6,
+          70,
+          -300
+        ],
+        "name": "ma mow 7",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          -54,
+          80,
+          -265
+        ],
+        "name": "ma mow 8",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          -57,
+          124,
+          -342
+        ],
+        "name": "ma mow 9",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      },
+      {
+        "pos": [
+          45,
+          98,
+          -313
+        ],
+        "name": "ma mow 10",
+        "colorComponents": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "alpha": 0.5,
+        "shouldRender": false
+      }
+    ],
+    "ordered": true
+  },
+  {
     "name": "Diamond",
     "island": "mining_3",
     "waypoints": [

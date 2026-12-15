@@ -66,8 +66,8 @@ damageTiltStrength:0.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:false
-resourcePacks:["vanilla","server/00000000/242681e6-5e10-3cc8-8a64-451bdbf97e0b","file/Stay True 1.21.5.zip","file/FurSky Reborn.cats.zip","file/Skyblock Dark UI 1.19 for 26.1.2+.zip","file/Dark Skyblock v2.0c.cats.zip","file/§6§lCC Click Sound §e§l26.1+.zip","file/§6§lALAND\u0027s Enchanted Books - Hypixel SkyBlock §e§l26.1.2+.zip","file/§6§lVanilla Tweaks 26.3.x.zip"]
-incompatibleResourcePacks:["file/Stay True 1.21.5.zip","file/§6§lALAND\u0027s Enchanted Books - Hypixel SkyBlock §e§l26.1.2+.zip"]
+resourcePacks:["vanilla","server/00000000/242681e6-5e10-3cc8-8a64-451bdbf97e0b","file/Stay True 1.21.5.zip","file/FurSky Reborn.cats.zip","file/Skyblock Dark UI 1.19 for 26.1.2+.zip","file/Dark Skyblock v2.0c.cats.zip","file/§6§lCC Click Sound §e§l26.3+.zip","file/§6§lALAND\u0027s Enchanted Books - Hypixel SkyBlock §e§l26.3+.zip","file/§6§lVanilla Tweaks 26.3.x.zip"]
+incompatibleResourcePacks:["file/Stay True 1.21.5.zip"]
 lastServer:
 lang:en_us
 chatVisibility:0
@@ -127,7 +127,7 @@ key_key.chat:key.keyboard.t
 key_key.playerlist:key.keyboard.tab
 key_key.pickItem:key.mouse.middle
 key_key.command:key.keyboard.slash
-key_key.friends:key.keyboard.o
+key_key.friends:key.keyboard.unknown
 key_key.socialInteractions:key.keyboard.unknown
 key_key.toggleGui:key.keyboard.f1
 key_key.toggleSpectatorShaderEffects:key.keyboard.f4
@@ -177,10 +177,39 @@ key_key.debug.improvedTransparency:key.keyboard.x
 key_key.stfu.narrator_hotkey:key.keyboard.unknown
 key_key.stfu.skip_music:key.keyboard.unknown
 key_key.stfu.toggle_music:key.keyboard.unknown
+key_Pick Up Stash:key.keyboard.unknown
 key_customscoreboard.keybinds.toggle:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 key_key.entityculling.toggleBoxes:key.keyboard.unknown
 key_iconographic.keybind.toggle:key.keyboard.unknown
+key_key.iq.open-config:key.keyboard.unknown
+key_key.iq.advance-croesus-page:key.keyboard.unknown
+key_key.iq.go-back-croesus-page:key.keyboard.unknown
+key_key.iq.open-wardrobe:key.keyboard.unknown
+key_key.iq.open-loadouts:key.keyboard.unknown
+key_key.iq.wardrobe-slot-1:key.keyboard.unknown
+key_key.iq.wardrobe-slot-2:key.keyboard.unknown
+key_key.iq.wardrobe-slot-3:key.keyboard.unknown
+key_key.iq.wardrobe-slot-4:key.keyboard.unknown
+key_key.iq.wardrobe-slot-5:key.keyboard.unknown
+key_key.iq.wardrobe-slot-6:key.keyboard.unknown
+key_key.iq.wardrobe-slot-7:key.keyboard.unknown
+key_key.iq.wardrobe-slot-8:key.keyboard.unknown
+key_key.iq.wardrobe-slot-9:key.keyboard.unknown
+key_key.iq.loadouts-slot-1:key.keyboard.unknown
+key_key.iq.loadouts-slot-2:key.keyboard.unknown
+key_key.iq.loadouts-slot-3:key.keyboard.unknown
+key_key.iq.loadouts-slot-4:key.keyboard.unknown
+key_key.iq.loadouts-slot-5:key.keyboard.unknown
+key_key.iq.loadouts-slot-6:key.keyboard.unknown
+key_key.iq.loadouts-slot-7:key.keyboard.unknown
+key_key.iq.loadouts-slot-8:key.keyboard.unknown
+key_key.iq.loadouts-slot-9:key.keyboard.unknown
+key_key.iq.loadouts-slot-10:key.keyboard.unknown
+key_key.iq.loadouts-slot-11:key.keyboard.unknown
+key_key.iq.loadouts-slot-12:key.keyboard.unknown
+key_key.iq.loadouts-next-page:key.keyboard.unknown
+key_key.iq.loadouts-previous-page:key.keyboard.unknown
 key_key.tooltipscroll.moveUp:key.keyboard.unknown
 key_key.tooltipscroll.moveDown:key.keyboard.unknown
 key_key.tooltipscroll.reset:key.keyboard.unknown
@@ -223,7 +252,7 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
-soundCategory_master:0.5022075055187638
+soundCategory_master:0.10485651214128032
 soundCategory_music:0.0
 soundCategory_record:0.10798122065727686
 soundCategory_weather:0.20892018779342716

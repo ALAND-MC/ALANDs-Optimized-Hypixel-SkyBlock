@@ -377,5 +377,867 @@
         "RAW_FISH": 2
       }
     }
+  ],
+  "SMELTING_TALISMAN": [
+    {
+      "quantity": 1,
+      "items": {
+        "COAL": 32
+      }
+    }
+  ],
+  "ROOKIE_PICKAXE": [
+    {
+      "quantity": 1,
+      "items": {
+        "COPPER_INGOT": 4,
+        "STICK": 2
+      }
+    }
+  ],
+  "AUTOSTEP_TALISMAN": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_INGOT": 4
+      }
+    }
+  ],
+  "ENCHANTED_COPPER_INGOT": [
+    {
+      "quantity": 1,
+      "items": {
+        "COPPER_INGOT": 160
+      }
+    }
+  ],
+  "POCKET_LIGHTNING_ROD": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_INGOT": 48
+      }
+    }
+  ],
+  "EXPOSED_POCKET_LIGHTNING_ROD": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_BLOCK": 4,
+        "POCKET_LIGHTNING_ROD": 1
+      }
+    }
+  ],
+  "ENCHANTED_COPPER_BLOCK": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_INGOT": 160
+      }
+    }
+  ],
+  "BLIZZARD_BOTTLE": [
+    {
+      "quantity": 1,
+      "items": {
+        "WALNUT": 4,
+        "ICE_HUNK": 48,
+        "HILT_OF_TRUE_ICE": 1
+      }
+    }
+  ],
+  "WEATHERED_POCKET_LIGHTNING_ROD": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_BLOCK": 16,
+        "EXPOSED_POCKET_LIGHTNING_ROD": 1
+      }
+    }
+  ],
+  "GOLEMHEART": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLEMHEART_CHAMBER": 9
+      }
+    }
+  ],
+  "ENCHANTED_GLASS": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_SAND": 160
+      }
+    }
+  ],
+  "OXIDIZED_POCKET_LIGHTNING_ROD": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_BLOCK": 64,
+        "WEATHERED_POCKET_LIGHTNING_ROD": 1
+      }
+    }
+  ],
+  "LAPIS_PICKAXE": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLD_INGOT": 64,
+        "ROOKIE_PICKAXE": 1,
+        "STICK": 1
+      }
+    }
+  ],
+  "PERSONAL_COMPACTOR_COMBAT_4000": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_SPIDER_EYE": 6
+      }
+    }
+  ],
+  "PERSONAL_COMPACTOR_MINING_4000": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_REDSTONE": 6
+      }
+    }
+  ],
+  "COIN_TALISMAN": [
+    {
+      "quantity": 1,
+      "items": {
+        "EMERALD": 128
+      }
+    }
+  ],
+  "ORE_LASER": [
+    {
+      "quantity": 1,
+      "items": {
+        "COBBLESTONE": 448,
+        "ENCHANTED_EMERALD": 1,
+        "ENCHANTED_REDSTONE": 1
+      }
+    }
+  ],
+  "SPECKLED_NECKLACE": [
+    {
+      "quantity": 1,
+      "items": {
+        "EMERALD": 64,
+        "DIAMOND": 96
+      }
+    }
+  ],
+  "SPECKLED_GAUNTLET": [
+    {
+      "quantity": 1,
+      "items": {
+        "EMERALD": 96,
+        "DIAMOND": 192
+      }
+    }
+  ],
+  "SPECKLED_BELT": [
+    {
+      "quantity": 1,
+      "items": {
+        "EMERALD": 128,
+        "DIAMOND": 32
+      }
+    }
+  ],
+  "SPECKLED_CLOAK": [
+    {
+      "quantity": 1,
+      "items": {
+        "DIAMOND": 96,
+        "EMERALD": 128
+      }
+    }
+  ],
+  "CARROT_COLORED_VINYL_SET": [
+    {
+      "quantity": 1,
+      "items": {
+        "CARROT_ZEST": 9,
+        "ENCHANTED_OAK_LOG": 15
+      }
+    }
+  ],
+  "ENCHANTED_OAK_LOG": [
+    {
+      "quantity": 1,
+      "items": {
+        "LOG": 160
+      }
+    }
+  ],
+  "LIVING_ALLOY": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_IRON": 12,
+        "ENCHANTED_GOLD": 16,
+        "ENCHANTED_COPPER_INGOT": 8
+      }
+    }
+  ],
+  "BEGINNER_FISHING_SACK": [
+    {
+      "quantity": 1,
+      "items": {
+        "RAW_FISH": 8,
+        "LEATHER": 1
+      }
+    }
+  ],
+  "FISH_AFFINITY_RING": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 8,
+        "SOGGY_SKULL": 4,
+        "FISH_AFFINITY_TALISMAN": 1
+      }
+    }
+  ],
+  "FISH_AFFINITY_ARTIFACT": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 16,
+        "LEECH_SUCKER": 8,
+        "FISH_AFFINITY_RING": 1
+      }
+    }
+  ],
+  "FISH_AFFINITY_TALISMAN": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 4,
+        "WALKER_SCUTE": 4
+      }
+    }
+  ],
+  "FISH_AFFINITY_RELIC": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 32,
+        "ENDSTONE_ROSE": 16,
+        "FISH_AFFINITY_ARTIFACT": 1
+      }
+    }
+  ],
+  "FISH_AFFINITY_HEIRLOOM": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 64,
+        "GLISTENING_SCALE": 32,
+        "FISH_AFFINITY_RELIC": 1
+      }
+    }
+  ],
+  "BOX_OF_FISHING_BAIT_LEGENDARY": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 1,
+        "GLISTENING_SCALE": 1
+      }
+    }
+  ],
+  "HUNTER_RING": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 224,
+        "GRIZZLY_BAIT": 1,
+        "HUNTER_TALISMAN": 1
+      }
+    }
+  ],
+  "POOCH_SWORD": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 64,
+        "FIGSTONE": 32,
+        "GRIZZLY_BAIT": 2,
+        "SHAMAN_SWORD": 1
+      }
+    }
+  ],
+  "RED_CLAW_ARTIFACT": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_LEATHER": 256,
+        "GOLDEN_TOOTH": 54,
+        "RED_CLAW_RING": 1,
+        "RED_CLAW_EGG": 1
+      }
+    }
+  ],
+  "WOLF_REPELLENT": [
+    {
+      "quantity": 1,
+      "items": {
+        "FIGSTONE": 4,
+        "GOLDEN_TOOTH": 32,
+        "INK_SACK:3": 1,
+        "ENCHANTED_IRON_BLOCK": 8,
+        "RED_CLAW_EGG": 1
+      }
+    }
+  ],
+  "FIGSTONE": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_FIG_LOG": 160
+      }
+    }
+  ],
+  "GOLDEN_TOOTH": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 128,
+        "ENCHANTED_GOLD": 32
+      }
+    }
+  ],
+  "ENCHANTED_GOLD": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLD_INGOT": 160
+      }
+    }
+  ],
+  "COD_SINKER": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 3
+      }
+    }
+  ],
+  "EPIC_HOOK": [
+    {
+      "quantity": 1,
+      "items": {
+        "CONDENSED_WATER_LILY": 2,
+        "ALLIGATOR_SKIN": 16
+      }
+    }
+  ],
+  "RARE_HOOK": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_WATER_LILY": 64,
+        "OLD_LEATHER_BOOT": 1
+      }
+    }
+  ],
+  "ENCHANTED_WATER_LILY": [
+    {
+      "quantity": 1,
+      "items": {
+        "WATER_LILY": 160
+      }
+    }
+  ],
+  "UNCOMMON_HOOK": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_WATER_LILY": 2,
+        "BUSTED_BELT_BUCKLE": 1
+      }
+    }
+  ],
+  "ANOMALY_DETECTOR": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_IRON": 64,
+        "ENCHANTED_COPPER_INGOT": 8
+      }
+    }
+  ],
+  "BLOOD_INJECTOR": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_LEATHER": 128,
+        "EVER_REGENERATING_HEART": 1,
+        "GOLDEN_TOOTH": 64,
+        "ENCHANTED_GOLD_BLOCK": 1
+      }
+    }
+  ],
+  "STARRED_VENGEFUL_MONARCH_GLOVES": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_FRAGMENT": 20,
+        "GOLDEN_TOOTH": 128,
+        "VENGEFUL_MONARCH_GLOVES": 1
+      }
+    }
+  ],
+  "VENGEFUL_MONARCH_GLOVES": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_GOLD_BLOCK": 128,
+        "GOLDEN_TOOTH": 192,
+        "SOUL_OF_THE_OMEGA": 1,
+        "EVER_REGENERATING_HEART": 2
+      }
+    }
+  ],
+  "DIRT_BOTTLE": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_GLASS": 3,
+        "SAND": 1
+      }
+    }
+  ],
+  "ENCHANTED_SAND": [
+    {
+      "quantity": 1,
+      "items": {
+        "SAND": 160
+      }
+    }
+  ],
+  "ENCHANTED_REDSTONE_BLOCK": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_REDSTONE": 160
+      }
+    }
+  ],
+  "ENCHANTED_REDSTONE": [
+    {
+      "quantity": 1,
+      "items": {
+        "REDSTONE": 160
+      }
+    }
+  ],
+  "LIQUID_TUNING": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_REDSTONE_BLOCK": 128,
+        "ENCHANTED_GLASS": 48
+      }
+    }
+  ],
+  "COPPER_GENERATOR_11": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COPPER_BLOCK": 8,
+        "COPPER_GENERATOR_10": 1
+      }
+    }
+  ],
+  "TROPICAL_FISH_GENERATOR_1": [
+    {
+      "quantity": 1,
+      "items": {
+        "RAW_FISH:2": 64,
+        "FISHING_ROD": 1
+      }
+    }
+  ],
+  "ENCHANTED_CLOWNFISH": [
+    {
+      "quantity": 1,
+      "items": {
+        "RAW_FISH:2": 160
+      }
+    }
+  ],
+  "TROPICAL_FISH_GENERATOR_8": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_CLOWNFISH": 128,
+        "TROPICAL_FISH_GENERATOR_7": 1
+      }
+    }
+  ],
+  "TROPICAL_FISH_GENERATOR_9": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_CLOWNFISH": 256,
+        "TROPICAL_FISH_GENERATOR_8": 1
+      }
+    }
+  ],
+  "TROPICAL_FISH_GENERATOR_10": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_CLOWNFISH": 512,
+        "TROPICAL_FISH_GENERATOR_9": 1
+      }
+    }
+  ],
+  "TROPICAL_FISH_GENERATOR_11": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_COOKED_TROPICAL_FISH": 8,
+        "TROPICAL_FISH_GENERATOR_10": 1
+      }
+    }
+  ],
+  "ENCHANTED_COOKED_FISH": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_FISH": 160
+      }
+    }
+  ],
+  "ENCHANTED_RAW_FISH": [
+    {
+      "quantity": 1,
+      "items": {
+        "RAW_FISH": 160
+      }
+    }
+  ],
+  "ENCHANTED_COOKED_SALMON": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_RAW_SALMON": 160
+      }
+    }
+  ],
+  "ENCHANTED_RAW_SALMON": [
+    {
+      "quantity": 1,
+      "items": {
+        "RAW_FISH:1": 160
+      }
+    }
+  ],
+  "ENCHANTED_COOKED_PUFFERFISH": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_PUFFERFISH": 160
+      }
+    }
+  ],
+  "ENCHANTED_PUFFERFISH": [
+    {
+      "quantity": 1,
+      "items": {
+        "RAW_FISH:3": 160
+      }
+    }
+  ],
+  "RED_CLAW_TALISMAN": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 8,
+        "ENCHANTED_BONE": 1
+      }
+    }
+  ],
+  "RADIANT_POWER_ORB": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 16,
+        "ENCHANTED_EMERALD": 8
+      }
+    }
+  ],
+  "EDIBLE_MACE": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_MUTTON": 18,
+        "WOLF_TOOTH": 32
+      }
+    }
+  ],
+  "SVEN_GENERATOR_1": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 80,
+        "ENCHANTED_LEATHER": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_12": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_GENERATOR_11": 1,
+        "GENERATOR_UPGRADE_STONE_SVEN_12": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_11": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 448,
+        "SVEN_GENERATOR_10": 1,
+        "SHEEP_GENERATOR_10": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_2": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 140,
+        "SVEN_GENERATOR_1": 1,
+        "GOLD_GENERATOR_1": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_3": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 280,
+        "SVEN_GENERATOR_2": 1,
+        "SHEEP_GENERATOR_2": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_4": [
+    {
+      "quantity": 1,
+      "items": {
+        "WOLF_TOOTH": 448,
+        "SVEN_GENERATOR_3": 1,
+        "GOLD_GENERATOR_3": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_5": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 7,
+        "SVEN_GENERATOR_4": 1,
+        "SHEEP_GENERATOR_4": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_6": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 14,
+        "SVEN_GENERATOR_5": 1,
+        "GOLD_GENERATOR_5": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_7": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 28,
+        "SVEN_GENERATOR_6": 1,
+        "SHEEP_GENERATOR_6": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_8": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 56,
+        "SVEN_GENERATOR_7": 1,
+        "GOLD_GENERATOR_7": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_9": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 112,
+        "SVEN_GENERATOR_8": 1,
+        "SHEEP_GENERATOR_8": 1
+      }
+    }
+  ],
+  "SVEN_GENERATOR_10": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 224,
+        "SVEN_GENERATOR_9": 1,
+        "GOLD_GENERATOR_9": 1
+      }
+    }
+  ],
+  "GOLD_GENERATOR_1": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLD_INGOT": 80,
+        "WOOD_PICKAXE": 1
+      }
+    }
+  ],
+  "ZOG_ANVIL": [
+    {
+      "quantity": 1,
+      "items": {
+        "ANCIENT_CLAW": 96,
+        "GRIFFIN_FEATHER": 16
+      }
+    }
+  ],
+  "HEPHAESTUS_ANVIL": [
+    {
+      "quantity": 1,
+      "items": {
+        "BRAIDED_GRIFFIN_FEATHER": 2,
+        "ENCHANTED_GOLD_BLOCK": 64,
+        "ZOG_ANVIL": 1,
+        "ENCHANTED_ANCIENT_CLAW": 128,
+        "MYTHOS_FRAGMENT": 32
+      }
+    }
+  ],
+  "BRAIDED_GRIFFIN_FEATHER": [
+    {
+      "quantity": 1,
+      "items": {
+        "GRIFFIN_FEATHER": 160,
+        "SOUL_STRING": 256
+      }
+    }
+  ],
+  "SHEEP_GENERATOR_2": [
+    {
+      "quantity": 1,
+      "items": {
+        "MUTTON": 128,
+        "SHEEP_GENERATOR_1": 1
+      }
+    }
+  ],
+  "SHEEP_GENERATOR_1": [
+    {
+      "quantity": 1,
+      "items": {
+        "MUTTON": 64,
+        "WOOD_SWORD": 1
+      }
+    }
+  ],
+  "SHEEP_GENERATOR_6": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_MUTTON": 24,
+        "SHEEP_GENERATOR_5": 1
+      }
+    }
+  ],
+  "SHEEP_GENERATOR_8": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_MUTTON": 128,
+        "SHEEP_GENERATOR_7": 1
+      }
+    }
+  ],
+  "SHEEP_GENERATOR_10": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_MUTTON": 512,
+        "SHEEP_GENERATOR_9": 1
+      }
+    }
+  ],
+  "ENCHANTED_SLIME_BALL": [
+    {
+      "quantity": 1,
+      "items": {
+        "SLIME_BALL": 160
+      }
+    }
+  ],
+  "SEARING_STONE": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_MAGMA_CREAM": 50,
+        "MAGMA_CHUNK": 50,
+        "ENCHANTED_NETHERRACK": 30
+      }
+    }
+  ],
+  "ENCHANTED_NETHERRACK": [
+    {
+      "quantity": 1,
+      "items": {
+        "NETHERRACK": 160
+      }
+    }
+  ],
+  "EXALTED_LUSHLILAC_BONBON": [
+    {
+      "quantity": 1,
+      "items": {
+        "LUSHLILAC": 64,
+        "ENCHANTED_SEA_LUMIES": 4
+      }
+    }
+  ],
+  "ENCHANTED_SEA_LUMIES": [
+    {
+      "quantity": 1,
+      "items": {
+        "SEA_LUMIES": 160
+      }
+    }
+  ],
+  "WISE_WITHER_CHESTPLATE": [
+    {
+      "quantity": 1,
+      "items": {
+        "GIANT_FRAGMENT_LASER": 8,
+        "WITHER_CHESTPLATE": 1
+      }
+    }
   ]
 }

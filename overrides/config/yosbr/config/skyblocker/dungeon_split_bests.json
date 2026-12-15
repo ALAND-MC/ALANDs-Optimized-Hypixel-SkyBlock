@@ -4,6 +4,12 @@
       "F1": {
         "skyblocker.dungeons.splits.bloodOpen": 41464
       },
+      "F5": {
+        "skyblocker.dungeons.splits.livid": 22571,
+        "skyblocker.dungeons.splits.portalEntry": 4661,
+        "skyblocker.dungeons.splits.bloodClear": 52297,
+        "skyblocker.dungeons.splits.bloodOpen": 34441
+      },
       "F7": {
         "skyblocker.dungeons.splits.bloodOpen": 194824
       }
