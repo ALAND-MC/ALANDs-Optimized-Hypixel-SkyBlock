@@ -5,7 +5,7 @@ What sets this modpack apart from others:
 * Includes all the essential optimization and QoL mods for Hypixel SkyBlock
 * Pre-configured mods with all the necessary features without having 20 obtrusive overlays
 * Ready-to-go command macros/keybinds for almost every warp and menu in SkyBlock
-* Fully open source with frequent updates for all relevant versions
+* Fully open source with frequent updates for all latest versions
 * Optional resource packs that enhance the general experience
 
 Release Trailer: https://www.youtube.com/watch?v=plB94X265z4
@@ -17,12 +17,10 @@ Installation Guide:
 1. Install Prism Launcher (HIGHLY RECOMMENDED, It's faster, better, and has a ton of QoL features)
 2. In Prism Launcher, click Add Instance ➞ Modrinth ➞ Type "ALAND" in the Search ➞ Click the Modpack ➞ Click OK
 
-TIP 1: For Prism users, make sure you select the correct Java version and dedicate at least 4GB of RAM. If you
-also plan on using the Hypixel+ resource pack then put this inside the JVM arguments field: -Xss4M
+TIP 1: For Prism users, make sure you select the correct Java version and dedicate at least 4GB of RAM.
 
-TIP 2: After joining the game, type /firmament macros or tap the "Delete" key on your keyboard to open the
-command macros/keybinds. These run commands for Hypixel SkyBlock such as warps and menus for quick access
-and you can edit them if you want.
+TIP 2: Type /skyocean keybinds to open the command macros/keybinds. These run commands for Hypixel SkyBlock such as
+warps and menus for quick access and you can edit them if you want.
 
 TIP 3: Don't like a certain mod/feature/resource pack? Just delete/configure it however you like!
 
