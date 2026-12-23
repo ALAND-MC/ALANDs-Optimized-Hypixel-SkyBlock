@@ -6,7 +6,7 @@
           "pets": [
             {
               "petInternalName": "RABBIT;5",
-              "exp": 4.88305434E7,
+              "exp": 4.89904304E7,
               "uuid": "50dc765b-bdaa-4993-934f-3bf11d407909"
             },
             {
@@ -86,8 +86,8 @@
             },
             {
               "petInternalName": "GOLDEN_DRAGON;4",
-              "heldItemInternalName": "MINOS_RELIC",
-              "exp": 2.247203894719996E8,
+              "heldItemInternalName": "HEPHAESTUS_REMEDIES",
+              "exp": 2.351646332E8,
               "uuid": "247b2800-ad4f-4e15-bc56-00f70744e29e"
             },
             {
@@ -177,7 +177,7 @@
             {
               "petInternalName": "GRIFFIN;5",
               "heldItemInternalName": "FOUR_EYED_FISH",
-              "exp": 7.151200309333333E7,
+              "exp": 7.1512018E7,
               "uuid": "f060c493-7777-4048-8741-0fdae0cbde4f"
             },
             {
@@ -195,7 +195,7 @@
             {
               "petInternalName": "HOUND;4",
               "heldItemInternalName": "PET_ITEM_LUCKY_CLOVER",
-              "exp": 2.646366842137137E7,
+              "exp": 3.376042824399998E7,
               "uuid": "5f70bcd0-29b6-477e-a8b8-3c35e74a07f6"
             },
             {
@@ -307,7 +307,7 @@
             {
               "petInternalName": "SCATHA;4",
               "heldItemInternalName": "PET_ITEM_QUICK_CLAW",
-              "exp": 3.301289835E8,
+              "exp": 3.30442896E8,
               "uuid": "4223e26a-a341-43c6-a69e-41350d38ffc2"
             },
             {
@@ -453,7 +453,7 @@
             {
               "petInternalName": "ROSE_DRAGON;4",
               "heldItemInternalName": "POIGNANT_LUCKY_CLOVER",
-              "exp": 4.022039847E8,
+              "exp": 4.050911645E8,
               "uuid": "c2911091-0dac-41fa-8876-b676c669b039"
             },
             {
@@ -501,13 +501,13 @@
             {
               "petInternalName": "GOLD_GOLEM;7",
               "heldItemInternalName": "ALL_SKILLS_SUPER_BOOST",
-              "exp": 2267916.8,
+              "exp": 3680804.5,
               "uuid": "627432c4-cfb0-42fc-86fa-f0b986a0c691"
             },
             {
               "petInternalName": "COPPER_GOLEM;4",
               "heldItemInternalName": "ORE_LASER",
-              "exp": 668526.5676272556,
+              "exp": 2203884.9692176734,
               "uuid": "8a324ad5-08be-47ab-8b39-5ec6fa495446"
             }
           ],

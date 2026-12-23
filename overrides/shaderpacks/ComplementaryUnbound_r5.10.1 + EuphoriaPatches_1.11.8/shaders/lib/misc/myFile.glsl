@@ -1,2 +1,2 @@
-// Euphoria Patches 1.11.7
+// Euphoria Patches 1.11.8
 // Developed by SpacEagle17

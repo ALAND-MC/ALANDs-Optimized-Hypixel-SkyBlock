@@ -320,7 +320,7 @@
               "status": "CORRECT"
             },
             "ANCIENT_CLAW": {
-              "amount": 16768,
+              "amount": 16624,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -345,7 +345,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_ANCIENT_CLAW": {
-              "amount": 1963,
+              "amount": 1858,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -370,17 +370,17 @@
               "status": "CORRECT"
             },
             "GREEN_CANDY": {
-              "amount": 3539,
+              "amount": 3548,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "GREEN_GIFT": {
-              "amount": 1772,
+              "amount": 1784,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "GRIFFIN_FEATHER": {
-              "amount": 973,
+              "amount": 641,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -400,7 +400,7 @@
               "status": "CORRECT"
             },
             "MYTHOS_FRAGMENT": {
-              "amount": 326,
+              "amount": 294,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -420,7 +420,7 @@
               "status": "CORRECT"
             },
             "PURPLE_CANDY": {
-              "amount": 3782,
+              "amount": 3793,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -460,7 +460,7 @@
               "status": "CORRECT"
             },
             "WHITE_GIFT": {
-              "amount": 3549,
+              "amount": 3556,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -470,7 +470,7 @@
               "status": "CORRECT"
             },
             "RED_GIFT": {
-              "amount": 7,
+              "amount": 14,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -810,7 +810,7 @@
               "status": "CORRECT"
             },
             "GOLDEN_TOOTH": {
-              "amount": 889,
+              "amount": 6,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -905,7 +905,7 @@
               "status": "CORRECT"
             },
             "WOLF_TOOTH": {
-              "amount": 875,
+              "amount": 26145,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2360,7 +2360,7 @@
               "status": "CORRECT"
             },
             "JUNGLE_KEY": {
-              "amount": 1,
+              "amount": 5,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2585,7 +2585,7 @@
               "status": "CORRECT"
             },
             "ENCHANTED_FIG_LOG": {
-              "amount": 1816,
+              "amount": 93,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2595,12 +2595,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_MANGROVE_LOG": {
-              "amount": 319,
+              "amount": 86,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_OAK_LOG": {
-              "amount": 4,
+              "amount": 53,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2625,7 +2625,7 @@
               "status": "CORRECT"
             },
             "FIGSTONE": {
-              "amount": 0,
+              "amount": 8,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -2635,12 +2635,12 @@
               "status": "CORRECT"
             },
             "ENCHANTED_HELIX_LOG": {
-              "amount": 3018,
+              "amount": 3020,
               "lastChange": 0,
               "status": "CORRECT"
             },
             "ENCHANTED_HONEYCOMB": {
-              "amount": 0,
+              "amount": 6,
               "lastChange": 0,
               "status": "CORRECT"
             },
@@ -3470,7 +3470,7 @@
               "status": "CORRECT"
             },
             "SVEN_FRAGMENT": {
-              "amount": 0,
+              "amount": 12,
               "lastChange": 0,
               "status": "CORRECT"
             },

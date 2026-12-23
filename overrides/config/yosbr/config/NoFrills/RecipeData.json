@@ -1239,5 +1239,289 @@
         "WITHER_CHESTPLATE": 1
       }
     }
+  ],
+  "WOLFHOUND_HELMET": [
+    {
+      "quantity": 1,
+      "items": {
+        "FIGSTONE": 64,
+        "RED_CLAW_EGG": 1,
+        "MANGCORE": 16,
+        "ENCHANTED_GOLD_BLOCK": 32,
+        "MASTIFF_HELMET": 1,
+        "GOLDEN_TOOTH": 64
+      }
+    }
+  ],
+  "MANGCORE": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_MANGROVE_LOG": 160
+      }
+    }
+  ],
+  "ENCHANTED_MANGROVE_LOG": [
+    {
+      "quantity": 1,
+      "items": {
+        "MANGROVE_LOG": 160
+      }
+    }
+  ],
+  "HUNTER_TALISMAN": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 64,
+        "ENCHANTED_ROTTEN_FLESH": 32
+      }
+    }
+  ],
+  "ETHOLOGIST_ARTIFACT": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 448,
+        "EVER_REGENERATING_HEART": 1,
+        "HUNTER_RING": 1
+      }
+    }
+  ],
+  "WOLFHOUND_LEGGINGS": [
+    {
+      "quantity": 1,
+      "items": {
+        "FIGSTONE": 64,
+        "RED_CLAW_EGG": 1,
+        "MANGCORE": 16,
+        "ENCHANTED_GOLD_BLOCK": 32,
+        "MASTIFF_LEGGINGS": 1,
+        "GOLDEN_TOOTH": 64
+      }
+    }
+  ],
+  "STARRED_WOLFHOUND_CHESTPLATE": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_FRAGMENT": 4,
+        "GOLDEN_TOOTH": 32,
+        "WOLFHOUND_CHESTPLATE": 1
+      }
+    }
+  ],
+  "WOLFHOUND_BOOTS": [
+    {
+      "quantity": 1,
+      "items": {
+        "FIGSTONE": 64,
+        "RED_CLAW_EGG": 1,
+        "MANGCORE": 16,
+        "ENCHANTED_GOLD_BLOCK": 32,
+        "MASTIFF_BOOTS": 1,
+        "GOLDEN_TOOTH": 64
+      }
+    }
+  ],
+  "WOLFHOUND_CHESTPLATE": [
+    {
+      "quantity": 1,
+      "items": {
+        "FIGSTONE": 64,
+        "RED_CLAW_EGG": 1,
+        "MANGCORE": 16,
+        "ENCHANTED_GOLD_BLOCK": 32,
+        "MASTIFF_CHESTPLATE": 1,
+        "GOLDEN_TOOTH": 64
+      }
+    }
+  ],
+  "SHAMAN_SWORD": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 2,
+        "ENCHANTED_IRON": 64,
+        "EDIBLE_MACE": 1
+      }
+    }
+  ],
+  "MASTIFF_HELMET": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 4,
+        "ENCHANTED_GOLD": 64,
+        "ENCHANTED_FIG_LOG": 64,
+        "HELMET_OF_THE_PACK": 1
+      }
+    }
+  ],
+  "MASTIFF_LEGGINGS": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 4,
+        "ENCHANTED_DIAMOND": 64,
+        "ENCHANTED_FIG_LOG": 64,
+        "LEGGINGS_OF_THE_PACK": 1
+      }
+    }
+  ],
+  "MASTIFF_BOOTS": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 4,
+        "ENCHANTED_DIAMOND": 64,
+        "ENCHANTED_FIG_LOG": 64,
+        "BOOTS_OF_THE_PACK": 1
+      }
+    }
+  ],
+  "MASTIFF_CHESTPLATE": [
+    {
+      "quantity": 1,
+      "items": {
+        "GOLDEN_TOOTH": 4,
+        "ENCHANTED_GOLD": 64,
+        "ENCHANTED_FIG_LOG": 64,
+        "CHESTPLATE_OF_THE_PACK": 1
+      }
+    }
+  ],
+  "HEPHAESTUS_REMEDIES": [
+    {
+      "quantity": 1,
+      "items": {
+        "ANTIQUE_REMEDIES": 3,
+        "HEPHAESTUS_ANVIL": 1
+      }
+    }
+  ],
+  "RUBY_POWER_SCROLL": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_PAPER": 48,
+        "FINE_RUBY_GEM": 16
+      }
+    }
+  ],
+  "JASPER_POWER_SCROLL": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_PAPER": 48,
+        "FINE_JASPER_GEM": 16
+      }
+    }
+  ],
+  "FINE_JASPER_GEM": [
+    {
+      "quantity": 1,
+      "items": {
+        "FLAWED_JASPER_GEM": 80
+      }
+    }
+  ],
+  "REHEATED_GUMMY_POLAR_BEAR": [
+    {
+      "quantity": 1,
+      "items": {
+        "CHILI_PEPPER": 4,
+        "ENCHANTED_SLIME_BALL": 4,
+        "ENCHANTED_SNOW_BLOCK": 4
+      }
+    }
+  ],
+  "STARRED_WOLFHOUND_HELMET": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_FRAGMENT": 4,
+        "GOLDEN_TOOTH": 32,
+        "WOLFHOUND_HELMET": 1
+      }
+    }
+  ],
+  "STARRED_WOLFHOUND_BOOTS": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_FRAGMENT": 4,
+        "GOLDEN_TOOTH": 32,
+        "WOLFHOUND_BOOTS": 1
+      }
+    }
+  ],
+  "STARRED_WOLFHOUND_LEGGINGS": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_FRAGMENT": 4,
+        "GOLDEN_TOOTH": 32,
+        "WOLFHOUND_LEGGINGS": 1
+      }
+    }
+  ],
+  "STARRED_POOCH_SWORD": [
+    {
+      "quantity": 1,
+      "items": {
+        "SVEN_FRAGMENT": 18,
+        "GOLDEN_TOOTH": 128,
+        "POOCH_SWORD": 1
+      }
+    }
+  ],
+  "ENCHANTED_BONE_BLOCK": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_BONE": 160
+      }
+    }
+  ],
+  "WOLF_ARTIFACT": [
+    {
+      "quantity": 1,
+      "items": {
+        "ENCHANTED_BONE_BLOCK": 4,
+        "STRONG_WOLF_CATALYST": 1,
+        "MANGCORE": 3,
+        "WOLF_RING": 1
+      }
+    }
+  ],
+  "STARRED_ANNIHILATION_CLOAK": [
+    {
+      "quantity": 1,
+      "items": {
+        "ANNIHILATION_CLOAK": 1,
+        "MOLTEN_POWDER": 128,
+        "INFERNO_FRAGMENT": 20
+      }
+    }
+  ],
+  "STARRED_THE_PRIMORDIAL": [
+    {
+      "quantity": 1,
+      "items": {
+        "TARANTULA_FRAGMENT": 20,
+        "TARANTULA_SILK": 128,
+        "THE_PRIMORDIAL": 1
+      }
+    }
+  ],
+  "ROSEWATER_FLASK": [
+    {
+      "quantity": 1,
+      "items": {
+        "COMPACTED_WILD_ROSE": 32,
+        "NEW_BOTTLE_OF_JYRRE": 1
+      }
+    }
   ]
 }

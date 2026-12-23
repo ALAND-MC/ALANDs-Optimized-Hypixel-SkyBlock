@@ -3,6 +3,14 @@
   "subtitlesEnabled": false,
   "sounds": [
     {
+      "soundId": "hypixel_skyblock:mob.wolf_howl1",
+      "volume": 0.25
+    },
+    {
+      "soundId": "hypixel_skyblock:mob.wolf_howl2",
+      "volume": 0.25
+    },
+    {
       "soundId": "minecraft:block.anvil.destroy",
       "volume": 0.5
     },
@@ -44,6 +52,10 @@
     },
     {
       "soundId": "minecraft:block.portal.travel",
+      "volume": 0.25
+    },
+    {
+      "soundId": "minecraft:block.sculk_shrieker.shriek",
       "volume": 0.25
     },
     {

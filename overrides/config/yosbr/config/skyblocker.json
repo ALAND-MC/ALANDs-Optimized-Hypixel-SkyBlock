@@ -95,6 +95,7 @@
     },
     "chestValue": {
       "enableChestValue": true,
+      "useNpcPriceOnly": false,
       "color": "DARK_GREEN",
       "incompleteColor": "BLUE"
     },
@@ -221,9 +222,9 @@
         "Small Brain IV"
       ],
       "auctionHistory": [
+        "Discrite",
         "Manti-core",
-        "new year cake",
-        "Slug"
+        "new year cake"
       ],
       "museumHistory": [
         "Pooch Sword",
@@ -290,7 +291,7 @@
     },
     "experiments": {
       "enableChronomatronSolver": false,
-      "enableSuperpairsSolver": true,
+      "enableSuperpairsSolver": false,
       "enableUltrasequencerSolver": false,
       "blockIncorrectClicks": false
     },
@@ -696,7 +697,7 @@
       "enigmaSoulWaypoints": false,
       "highlightFoundEnigmaSouls": false,
       "autoDetectMcGrubber": true,
-      "mcGrubberStacks": 3
+      "mcGrubberStacks": 5
     },
     "end": {
       "enableEnderNodeHelper": false,
@@ -712,14 +713,14 @@
     }
   },
   "slayers": {
-    "highlightMinis": "OFF",
+    "highlightMinis": "GLOW",
     "highlightBosses": "OFF",
     "highlightColor": -47104,
     "displayBossbar": false,
-    "bossSpawnAlert": false,
-    "miniBossSpawnAlert": false,
+    "bossSpawnAlert": true,
+    "miniBossSpawnAlert": true,
     "alertOtherMinibosses": false,
-    "showMiniBossNameInAlert": false,
+    "showMiniBossNameInAlert": true,
     "slainTime": false,
     "enableHud": false,
     "hideSlayerMinibossSpawn": "PASS",
@@ -755,8 +756,8 @@
       "hideHellionShield": "PASS"
     },
     "wolfSlayer": {
-      "muteWolfSounds": false,
-      "hideSvenPupNametag": true
+      "muteWolfSounds": true,
+      "hideSvenPupNametag": false
     },
     "spiderSlayer": {
       "muteSpiderSounds": false

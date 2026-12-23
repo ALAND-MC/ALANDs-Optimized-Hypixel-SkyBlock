@@ -1,6 +1,6 @@
 {
     // The version of the config file. Do not change this unless you know what you are doing.
-    "rconfig:version": 7,
+    "rconfig:version": 9,
     "Burrows": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
@@ -29,6 +29,15 @@
         "SubGuessColor": -7566196,
         // Writes Possible on sub guesses too, not only the block highlight. Easier to see, but more clutter.
         "showTextOnSubGuess": false,
+        // Guesses the burrow from the trail your spade ability leaves. Needs Dripping Lava particles and /particlequality extreme.
+        "spadeGuess": true,
+        // Shows where to use your spade until you have 7 chains. Starts on launch, after resetting burrows at Diana, after /sboclearburrows, or when no burrow, arrow or guess waypoints remain. The guess line and warp key go there. It stops after 4 spade uses in a row find no new chain.
+        "lookForMaxChains": false,
+        /*
+         * Color of the place to stand and use your spade to find a new chain.
+         * [Color Format: RGB]
+         */
+        "LookForMaxChainsColor": -23040,
         // Finds burrows near you from their particles while you hold a shovel and marks them as Start, Mob or Treasure. Needs Critical Hit and Enchant particles and /particlequality extreme. /sboclearburrows resets the waypoints.
         "closeBurrowDetection": true,
         /*
@@ -61,6 +70,19 @@
         "ongoingChainsDisplay": false,
         // Only shows the Pending Start and Active counts, without the details for finding mod issues.
         "simpleChainsOverlayMode": true,
+        // Stops the music that sometimes plays without end when you use the Ancestral, Archaic or Deific spade. A Hypixel bug, SkyHanni has the same fix.
+        "muteBuggedSpadeSounds": true,
+        // Titles that tell you to use your spade: when a chain ends, and when the arrow guess fails. Pick which below.
+        "spadeTitles": false,
+        // Tells you to use your spade when a chain is done and no guess or burrow is within Distance below. That usually finds a new start burrow.
+        "showTitleWhenChainEnds": false,
+        /*
+         * The Title on Chain End only shows with no guess or burrow this close to you. 0 always shows it.
+         * Range: 0 - 150
+         */
+        "chainEndTitleDistance": 90,
+        // Tells you to use your spade when the arrow guess can not find the next burrow. Useful if the arrow guess ever fails.
+        "showTitleWhenFailure": false,
         // Lines from you to the closest guess or burrow and to rare mobs. Pick which below.
         "waypointLines": true,
         /*
@@ -116,32 +138,6 @@
          * Range: 0 - 150
          */
         "showDistanceCutoff": 50
-    },
-    "Spade": {
-        // Subs switched off in the settings, their on/off settings count as off.
-        "sbo:disabledSubs": [],
-        // Guesses the burrow from the trail your spade ability leaves. Needs Dripping Lava particles and /particlequality extreme.
-        "spadeGuess": true,
-        // After starting the game or /sboclearburrows, shows places across the hub to use your spade until you have 7 chains. The guess line and warp key go there. It stops after 4 spade uses in a row find no new chain.
-        "lookForMaxChains": false,
-        /*
-         * Color of the place to stand and use your spade to find a new chain.
-         * [Color Format: RGB]
-         */
-        "LookForMaxChainsColor": -23040,
-        // Stops the music that sometimes plays without end when you use the Ancestral, Archaic or Deific spade. A Hypixel bug, SkyHanni has the same fix.
-        "muteBuggedSpadeSounds": true,
-        // Titles that tell you to use your spade: when a chain ends, and when the arrow guess fails. Pick which below.
-        "spadeTitles": false,
-        // Tells you to use your spade when a chain is done and no guess or burrow is within Distance below. That usually finds a new start burrow.
-        "showTitleWhenChainEnds": false,
-        /*
-         * The Title on Chain End only shows with no guess or burrow this close to you. 0 always shows it.
-         * Range: 0 - 150
-         */
-        "chainEndTitleDistance": 90,
-        // Tells you to use your spade when the arrow guess can not find the next burrow. Mostly not needed, the arrow guess tries again right after. Off by default.
-        "showTitleWhenFailure": false
     },
     "Warps": {
         // Subs switched off in the settings, their on/off settings count as off.
@@ -224,6 +220,12 @@
         "hideOwnWaypoints": [],
         // Highlights rare mobs (King, Manti, Sphinx, Inq) with a glowing effect.
         "HighlightRareMobs": true,
+        // Skip highlights and Lootshare labels on suspected leftover player models. Uses matched Diana nametags. Turn off to restore normal matching.
+        "filterDianaGhosts": false,
+        // Hide stationary Diana player models missing their nametag for 5 seconds, lingering Harpy corpses and orphaned Bleeds counters. May hide real mobs. Turn off to show them immediately.
+        "hideDianaGhosts": false,
+        // Draw a box around highlighted rare mobs and the hittable Siamese Lynx instead of using vanilla glow.
+        "simpleMobHighlight": false,
         /*
          * Glow color for Minos Inquisitor.
          * [Color Format: RGBA]
@@ -244,11 +246,71 @@
          * [Color Format: RGBA]
          */
         "SphinxGlowColor": -10892033,
+        // Highlights the Siamese Lynx you can hit right now with a glowing effect. It is the cat with the angry particles, and it changes after every hit.
+        "highlightLynx": true,
+        /*
+         * Glow color for the Siamese Lynx you can hit.
+         * [Color Format: RGB]
+         */
+        "lynxGlowColor": -6605,
+        // Draws a box around Diana mobs that you can't miss, also through other players but not through blocks.
+        "extraHighlight": false,
+        /*
+         * Which mobs get a box. Of the common mobs only the ones you dug out.
+         * Valid Values: harpy, lynx, rare, other
+         */
+        "extraHighlightMobs": [
+            "harpy",
+            "lynx",
+            "rare"
+        ],
+        /*
+         * Color of the box and the tracers.
+         * [Color Format: RGB]
+         */
+        "ExtraHighlightColor": -16711872,
+        /*
+         * How the box looks.
+         * Valid Values: filled_outline, filled, outline, corners
+         */
+        "extraHighlightStyle": "filled_outline",
+        /*
+         * How solid the inside of the box is, in percent. At 100 you no longer see the mob in it.
+         * Range: 5 - 100
+         */
+        "extraHighlightFill": 45,
+        /*
+         * How thick the edges of the box are.
+         * Range: 1 - 12
+         */
+        "extraHighlightLineWidth": 5,
+        /*
+         * Lines from your crosshair to the mobs, also when they are above or behind you.
+         * Valid Values: off, nearest, all
+         */
+        "extraHighlightTracers": "nearest",
+        /*
+         * How thick the tracers are.
+         * Range: 1 - 12
+         */
+        "extraHighlightTracerWidth": 6,
+        // Makes other players see-through while they stand close to a rare mob. (King, Manti, Sphinx, Inq)
+        "fadePlayersNearRareMobs": false,
+        /*
+         * Opacity (%) of players close to a rare mob. 0 hides them completely, including their name tag.
+         * Range: 0 - 100
+         */
+        "fadedPlayerOpacity": 30,
+        /*
+         * How close (blocks) a player has to be to a rare mob to be faded.
+         * Range: 1 - 30
+         */
+        "fadePlayersRange": 5,
         // In a party, shows Lootshared above rare mobs you did not spawn: grey until you hit 1% of their HP, then aqua.
         "lootshareDisplay": true,
         // Sends a party chat message once you dealt enough damage to lootshare a rare mob.
         "lootshareMessage": true,
-        // Sends how much damage you dealt to a rare mob in party chat when it dies. Only while you are in a party.
+        // Sends your damage in party chat when a rare mob you shared with your current party dies.
         "lootshareDamageMessage": false,
         // The lootshare party message, "Lootshare Secured" when empty. Use {mob} for the mob's name. Colors can be used with & and a color code (stripped when sending to party). [SBO-LS] is added at the end, so SBO users in your party see you lootshared.
         "lootshareText": [
@@ -256,6 +318,8 @@
         ],
         // While a rare mob is around, lists your party in red until they sent the SBO lootshare message, then aqua. /sboguis to move it.
         "lootsharePartyOverlay": false,
+        // Plays a level-up sound and shows a green title when everyone except the spawner has a checkmark on the lootshare overlay.
+        "everyoneLootsharedNotification": false,
         // Warns you when a rare mob drops below an HP value: with a title, a sound or both. Set the values below.
         "lowHpAlert": false,
         /*
@@ -365,6 +429,34 @@
          * Valid Values: off, total, event, session
          */
         "coaTracker": "off",
+        /*
+         * Shows how many items your High Class Archfiend Helmet doubled and deleted, and the coins that made or cost you at current prices. A tracker of its own: it counts every drop, not only Diana loot, and has its own resets (/sboresetarchfiendsession, /sboresetarchfiendyear). Only shown while you wear it. 
+         * /sboguis to move the overlay.
+         * 
+         * Valid Values: off, total, year, session
+         */
+        "archfiendTracker": "off",
+        /*
+         * The Archfiend Helmet Tracker lists every item worth at least this many coins, with how many were doubled and deleted. 250000 is 250k and 0 lists all items. The totals below always count every item.
+         * Type: Integer
+         */
+        "archfiendMinPriceCoins": 1000000,
+        /*
+         * How many items the Archfiend Helmet Tracker shows at once. With more items than that, scroll over the tracker in the inventory or chat to see the others.
+         * Range: 1 - 100
+         */
+        "archfiendItemLimit": 10,
+        /*
+         * Order of the items in the Archfiend Helmet Tracker. It can also be changed by clicking Sort above the tracker in the inventory.
+         * Valid Values: price_desc, price_asc, amount_desc, amount_asc, doubled, deleted
+         */
+        "archfiendSort": "price_desc",
+        // Shows in brackets how many coins the doubled and deleted items in the Archfiend Helmet Tracker are worth.
+        "archfiendItemCoins": true,
+        // Shows only what is left of each item in the Archfiend Helmet Tracker: 8 doubled and 7 deleted are +1, with the profit or loss of both together. The amount sorts use that number too. Hover over an item in the inventory or chat to see everything.
+        "archfiendCompactLoot": false,
+        // Resets the session of the Archfiend Helmet Tracker when you restart Minecraft. The Diana trackers have their own setting for that.
+        "archfiendResetSessionOnRestart": false,
         // Shows stats like Mobs since Inquisitor, Inquisitors since Chimera, /sboguis to move the overlay.
         "statsTracker": false,
         // Shows your highest magic find for sticks and chimeras (only after you dropped it once), /sboguis to move the overlay.
@@ -395,7 +487,7 @@
         "statsSort": "default",
         /*
          * The trackers shown as Minecraft text lines like the other overlays instead of the new box. Slightly better performance: plain text is the cheapest overlay to draw every frame.
-         * Valid Values: loot, mobs, stats, coa, chains, lootshare
+         * Valid Values: loot, mobs, stats, coa, chains, lootshare, archfiend
          */
         "legacyTrackers": [],
         /*
@@ -411,7 +503,7 @@
         "trackerFont": "minecraft",
         /*
          * The trackers with the new look that get a dark box behind them. The others show only the text, with a shadow so it stays readable, and slightly better performance since the box isn't drawn.
-         * Valid Values: loot, mobs, stats, coa, chains, lootshare
+         * Valid Values: loot, mobs, stats, coa, chains, lootshare, archfiend
          */
         "trackerBackground": [
             "loot",
@@ -419,7 +511,8 @@
             "stats",
             "coa",
             "chains",
-            "lootshare"
+            "lootshare",
+            "archfiend"
         ],
         /*
          * How dark the box behind the trackers is, in percent (78 is the normal look). Lower lets more of the game through, about 30% still keeps the text readable.
@@ -428,7 +521,7 @@
         "trackerBackgroundOpacity": 78,
         /*
          * The trackers with the new look whose text gets a black outline instead of the shadow, readable on any ground even without a box. Slightly more work per frame: the text is drawn five times.
-         * Valid Values: loot, mobs, stats, coa, chains, lootshare
+         * Valid Values: loot, mobs, stats, coa, chains, lootshare, archfiend
          */
         "trackerOutline": [],
         /*
@@ -541,17 +634,78 @@
          */
         "medalClipDurationSeconds": 30,
         /*
-         * Delay before Medal captures clips
+         * Delay before Medal captures clips. Drops and achievements within it, or less than 2 seconds apart (up to 10 seconds), make one clip, named after the first drop.
          * Range: 0 - 60000
          */
-        "medalCaptureDelayMs": 10000
+        "medalCaptureDelayMs": 10000,
+        // Also saves a Medal clip for the achievements picked under Achievement Clips. Only while the Diana tracker runs, not for achievements of older drops.
+        "medalAchievementClips": false,
+        // Saves the OBS replay buffer on the selected drops and achievements. OBS keeps the clip length (Settings > Output > Replay Buffer). Test it with /sbotestobsclip.
+        "obsEnabled": false,
+        /*
+         * The drops that save the replay buffer.
+         * Valid Values: chimera, shimmering_wool, brain_food, looting_7, minos_relic, manti_core, fateful_stinger, daedalus_stick, braided_griffin_feather, mythological_dye, myth_the_fish, crown_of_greed, hilt_of_revelations, washed_up_souvenir, dwarf_turtle_shelmet, crochet_tiger_plushie, antique_remedies, cretan_urn
+         */
+        "obsClips": [
+            "chimera",
+            "shimmering_wool",
+            "brain_food",
+            "looting_7",
+            "minos_relic",
+            "manti_core",
+            "fateful_stinger",
+            "daedalus_stick",
+            "braided_griffin_feather",
+            "mythological_dye",
+            "myth_the_fish",
+            "crown_of_greed",
+            "hilt_of_revelations",
+            "washed_up_souvenir",
+            "dwarf_turtle_shelmet",
+            "crochet_tiger_plushie",
+            "antique_remedies",
+            "cretan_urn"
+        ],
+        // Also saves the replay buffer for the achievements picked under Achievement Clips. Only while the Diana tracker runs, not for achievements of older drops.
+        "obsAchievementClips": true,
+        /*
+         * Seconds to wait after the drop before saving, so the clip also shows what came after it. Drops and achievements within this time, or less than 2 seconds apart (up to 10 seconds), make one clip, named after the first drop.
+         * Range: 0 - 60
+         */
+        "obsSaveDelaySeconds": 5,
+        // Starts the replay buffer when the Diana tracker starts running and stops it after a while without Diana. It only stops a replay buffer SBO started, not one you started yourself or one at another OBS address.
+        "obsFollowTracker": false,
+        /*
+         * Minutes without a dug burrow, mob or drop before the replay buffer stops. Stopping throws away what it recorded, so not after every short break.
+         * Range: 1 - 60
+         */
+        "obsStopAfterMinutes": 5,
+        // After each clip SBO names the file after the drop or achievement, like "Daedalus Stick Drop #3 2026-12-16 20-12-31.mp4", and posts [Open], [Folder] and [Delete] in chat. Only for OBS on this PC. A clip you save yourself at the same moment leaves both files as they are.
+        "obsChatControls": false,
+        // Where the OBS WebSocket server listens, ws://localhost:4455 by default.
+        "obsAddress": "ws://localhost:4455",
+        /*
+         * What to clip when an achievement unlocks. The camera in /sboachievements changes single ones.
+         * 
+         * - Back-to-Back: every b2b and b2b2b, also of mobs
+         * - Firsts: your first of each rare drop and rare mob
+         * - Rare drops: the rarest single drops, some secret
+         * - Big hauls: Chimera VIII, Got 'Em All and other counts
+         * - Everything else: milestones, bestiary, leaderboards, coins
+         * Valid Values: back_to_back, firsts, rare_drops, big_hauls, everything_else
+         */
+        "achievementClipKinds": [
+            "back_to_back",
+            "firsts",
+            "rare_drops"
+        ]
     },
     "Chat": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
         /*
          * Chat messages to hide, hover an option for which ones.
-         * Valid Values: spade, warping, burrows, burrow_loot, sphinx, autopet, implosion, sacks, kill_combo, lootshare, charm, cocoon
+         * Valid Values: spade, warping, burrows, burrow_loot, sphinx, autopet, implosion, sacks, kill_combo, lootshare, charm, cocoon, mob_tp
          */
         "hideMessages": [],
         /*
@@ -588,23 +742,23 @@
         "resendRefusedMessages": false,
         // Announces on screen when you drop a phoenix pet.
         "phoenixAnnouncer": true,
-        // Answers commands like !warp or !tps that players in your party write. Pick which commands below.
+        // Answers commands in party and co-op chat. Party management and player blocking only work in party chat.
         "partyCommands": true,
         // Enables !w, !warp command.
         "warpCommand": false,
         // Enables !allinv, !allinvite command.
         "allinviteCommand": false,
-        // Enables !transfer [Player] command. (if no player is defined it transfers the party to the command writer)
+        // Enables !transfer [Player] command, also known as !ptme. (if no player is defined it transfers the party to the command writer)
         "transferCommand": false,
         // Enables !promote/demote [Player] command. (if no player is defined it pro/demotes the command writer)
         "moteCommand": false,
         // Enables the !carrot command.
         "carrotCommand": false,
-        // Sends your time in party chat. (!time)
+        // Sends your time in party or co-op chat. (!time)
         "timeCommand": false,
-        // Sends the server tps in party chat. (!tps)
+        // Sends the server tps in party or co-op chat. (!tps)
         "tpsCommand": false,
-        // Enable Diana party commands. (!chim, !inq, !relic, !stick, !since, !burrow, !mob) (note: you need to have Diana tracker enabled)
+        // Enable Diana commands in party and co-op chat. (!chim, !inq, !relic, !stick, !since, !burrow, !mob, !stats {player}) (note: you need to have Diana tracker enabled)
         "dianaPartyCommands": true,
         // Enables the !block [Player] and !unblock [Player] command.
         "blockUser": true,
@@ -630,6 +784,22 @@
         "fastAotvJitter": false,
         // Fast AOTV works everywhere, not only in the hub with a Diana spade in your inventory.
         "fastAotvEverywhere": false,
+        // Stops you from walking into selected Hub portals while you have a Diana spade. Only the Rift also blocks AOTV use.
+        "preventRiftEntry": false,
+        /*
+         * Choose which portals to avoid. Spider's Den keeps you one block from the launch pad and its rear barriers.
+         * Valid Values: rift, spiders_den
+         */
+        "blockedPortals": [
+            "rift",
+            "spiders_den"
+        ],
+        // Reminds you in chat and with a toast when your Magic Find or Tracking Century Cake ran out.
+        "cakeReminder": false,
+        // Reminds you when you join SkyBlock. Also when SBO does not know when you ate the cake.
+        "cakeReminderOnJoin": true,
+        // Reminds you when a cake runs out and then every hour until you eat a new one.
+        "cakeReminderHourly": true,
         // Tracks the number of bobbers near you /sboguis to move the overlay.
         "bobberOverlay": false,
         // Tracks the players near you for legion buff /sboguis to move the overlay.
@@ -655,7 +825,12 @@
         // Only runs while your render distance is higher than the server one (8 on Hypixel). Saves a bit of performance.
         "chunkCacheAboveServerOnly": false,
         // Saves the cached chunks to disk and loads them when you join that area again, so far chunks show right away. Uses disk space.
-        "chunkCachePersistent": false
+        "chunkCachePersistent": false,
+        /*
+         * Advanced. Replacements and background loading each get this much time per tick. Higher values can reduce pop-in but may cause stutters. Set to 0 for unlimited time.
+         * Range: 0 - 20
+         */
+        "chunkCacheBudgetMs": 16
     },
     "General": {
         // Subs switched off in the settings, their on/off settings count as off.
@@ -734,6 +909,10 @@
         "alwaysInSkyblock": false,
         // Enable debug only messages for development purposes. §cDo not enable unless you are instructed to do so. §rDefault disabled.
         "debugOnlyMessages": false,
+        // Log chunk installation timings and detailed Arrow Guess failures, including coordinates and particle samples. Enable only while troubleshooting.
+        "chunkAndArrowDiagnostics": false,
+        // Include dig coordinates and candidate chains in the log when the started chain count would exceed seven.
+        "startedChainDiagnostics": false,
         // Show debug waypoints for burrows and arrow guesses that do not have a regular waypoint. §cDo not enable unless you are fine with debug waypoints. §rDefault disabled.
         "showInternalStateWaypoints": false,
         // Disables automatic tweaks the mod makes for you to have a better experience. §cDo not enable this unless you know what you are doing. §rThis for example will disable automatic pq extreme switch for Diana solver quality. Default disabled meaning automatic tweaks will be done.

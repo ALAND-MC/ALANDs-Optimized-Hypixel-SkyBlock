@@ -1,0 +1,295 @@
+{
+	"orderBookHints": {
+		"mode": "Detailed",
+		"show_remaining_in_native_book": false,
+		"show_remaining_in_widget_tooltips": false
+	},
+	"itemInfo": {
+		"enabled": true,
+		"range": "Week",
+		"show_buy_orders": true,
+		"show_sell_offers": true,
+		"show_volume": false,
+		"volume_metric": "MovingWeek",
+		"depth": "Hidden",
+		"show_orders": true
+	},
+	"enabled": true,
+	"alwaysActive": false,
+	"widgets": {
+		"global_fine_tune_scale": 1.0,
+		"global_background_override": null,
+		"manager_launcher_position": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"manager_launcher_scale": 1.0,
+		"manager_panel_width": 210,
+		"manager_panel_height_percent": 85,
+		"manager_launcher_visible": true,
+		"runtime_dragging": false,
+		"bazaar_orders": {
+			"frame": {
+				"enabled": false,
+				"placements": {
+					"default": {
+						"x": 1.0,
+						"y": 0.006
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"mode": "Detailed",
+			"visible_orders": 4,
+			"content_width": 200,
+			"abbreviate_enchanted": false,
+			"show_queue": true,
+			"show_undercut_gap": false,
+			"toggle_hint_state": "Shown"
+		},
+		"tracked_orders": {
+			"frame": {
+				"enabled": false,
+				"placements": {
+					"default": {
+						"x": 0.1234375,
+						"y": 0.225
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 200,
+			"visible_rows": 5,
+			"layout": "Standard",
+			"sort": "Manual"
+		},
+		"order_value": {
+			"frame": {
+				"enabled": false,
+				"placements": {
+					"default": {
+						"x": 0.3828125,
+						"y": 0.1075
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 205,
+			"display": "Detailed"
+		},
+		"order_book_price": {
+			"frame": {
+				"enabled": true,
+				"placements": {
+					"default": {
+						"x": 0.575,
+						"y": 0.1675
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 220,
+			"visible_rows": 8,
+			"show_order_count": true,
+			"side_display": "Relevant"
+		},
+		"bookmarks": {
+			"frame": {
+				"enabled": true,
+				"placements": {
+					"default": {
+						"x": 0.6421875,
+						"y": 0.225
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 200,
+			"visible_rows": 5,
+			"sort": "Manual",
+			"items": []
+		},
+		"order_presets": {
+			"frame": {
+				"enabled": true,
+				"placements": {
+					"default": {
+						"x": 0.642,
+						"y": 0.3
+					},
+					"sign": {
+						"x": 0.6,
+						"y": 0.183
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 50,
+			"visible_rows": 5,
+			"clipboard": true,
+			"show_disabled": false,
+			"volumes": [
+				1,
+				8,
+				16,
+				32,
+				64,
+				128,
+				256,
+				512,
+				1024
+			]
+		},
+		"order_limit": {
+			"frame": {
+				"enabled": true,
+				"placements": {
+					"default": {
+						"x": 0.2453125,
+						"y": 0.1625
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"number_style": "Compact",
+			"daily_limit": 1.5E10,
+			"show_progress_bar": false,
+			"used_today": 17056.0,
+			"last_reset_epoch_day": 20810
+		},
+		"product_context": {
+			"frame": {
+				"enabled": false,
+				"placements": {
+					"default": {
+						"x": 0.4,
+						"y": 0.086
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 260,
+			"mode": "Compact",
+			"number_format": "Short",
+			"show_inventory_total": true,
+			"show_book_totals": true,
+			"show_weekly_activity": true
+		},
+		"alerts": {
+			"frame": {
+				"enabled": false,
+				"placements": {
+					"default": {
+						"x": 1.0,
+						"y": 0.08
+					}
+				},
+				"override_scale": false,
+				"scale": 1.0,
+				"background_override": null
+			},
+			"content_width": 140,
+			"collapsed": false
+		}
+	},
+	"productInfo": {
+		"enabled": true,
+		"item_click_enabled": true,
+		"ctrl_shift_enabled": true,
+		"ctrl_shift_on_bazaar_items": true,
+		"show_outside_bazaar": false,
+		"price_tooltip_enabled": false,
+		"essence_cost_enabled": true,
+		"require_matching_name": true,
+		"site": "SkyblockBz"
+	},
+	"claimableOrderIndicator": {
+		"enabled": true
+	},
+	"orderActions": {
+		"enabled": true,
+		"copy_remaining": true,
+		"copy_remaining_modifier": "Ctrl",
+		"reopen_bazaar": false,
+		"reopen_last_buy_order_enabled": true,
+		"clear_on_close": true
+	},
+	"trackedOrders": {
+		"enabled": false,
+		"notify_best": true,
+		"only_on_priority_regain": true,
+		"sound_best": false,
+		"notify_matched": true,
+		"sound_matched": true,
+		"notify_undercut": true,
+		"sound_undercut": true,
+		"notify_self_undercut": true,
+		"goto_on_matched": "Order",
+		"goto_on_undercut": "Order",
+		"show_queue_info": true,
+		"queue_display_mode": "Both",
+		"group_orders": false,
+		"include_price_per_unit": false
+	},
+	"orderHighlight": {
+		"enabled": true,
+		"opacity": 65
+	},
+	"flipHelper": {
+		"enabled": true
+	},
+	"orderProtection": {
+		"enabled": true,
+		"show_chat_message": true,
+		"sound_on_blocked": true,
+		"block_undercut_percentage": true,
+		"max_buy_order_undercut": 15.0,
+		"max_sell_offer_undercut": 15.0,
+		"block_undercut_of_opposing": true
+	},
+	"tax": 1.125,
+	"alert": {
+		"enabled": true,
+		"toast_on_alert": true,
+		"detailed_alert_toasts": false,
+		"also_send_chat_message": false,
+		"remind_pending": true,
+		"alerts": [],
+		"reached_alerts": []
+	},
+	"orderListTooltip": {
+		"enabled": true,
+		"show_status": true,
+		"show_queue": true,
+		"show_prices": true,
+		"show_only_when_undercut": false
+	},
+	"orderItemTooltip": {
+		"enabled": true,
+		"show_status": true,
+		"show_queue": true,
+		"show_prices": false,
+		"show_only_when_undercut": true,
+		"show_estimated_time": false
+	},
+	"chatFilter": {
+		"enabled": true,
+		"filled_order_shortcut": true
+	}
+}

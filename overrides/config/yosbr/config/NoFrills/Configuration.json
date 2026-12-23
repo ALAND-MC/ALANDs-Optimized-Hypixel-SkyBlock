@@ -368,10 +368,10 @@
     "currentNick": ""
   },
   "experimentSolver": {
-    "enabled": false,
-    "chronomatron": false,
-    "ultrasequencer": false,
-    "superpairs": false
+    "enabled": true,
+    "chronomatron": true,
+    "ultrasequencer": true,
+    "superpairs": true
   },
   "calendarDate": {
     "enabled": false
